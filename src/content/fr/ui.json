@@ -6,7 +6,7 @@
   "menu": { "ouvrir": "Menu", "fermer": "Fermer", "nav": "Navigation principale", "navMobile": "Menu mobile" },
   "ancres": { "apropos": "a-propos", "services": "services", "projets": "projets", "parcours": "parcours", "contact": "contact" },
   "liens": { "apropos": "À propos", "services": "Services", "projets": "Projets", "parcours": "Parcours", "contact": "Contact" },
-  "boutons": { "whatsapp": "Discuter sur WhatsApp", "projets": "Voir mes projets", "projetWhatsapp": "Parler de votre projet sur WhatsApp" },
+  "boutons": { "whatsapp": "Discuter sur WhatsApp", "projets": "Voir mes projets", "projetWhatsapp": "Parler de votre projet sur WhatsApp", "cv": "Télécharger mon CV (PDF)", "cvCourt": "Télécharger en PDF" },
   "photos": {
     "accueil": "Salomé AKPO, bras croisés, en haut moutarde, le regard tourné vers le côté",
     "apropos": "Salomé AKPO debout, une main sur la hanche, en haut rose et pantalon bleu nuit",

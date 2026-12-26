@@ -6,7 +6,7 @@
   "menu": { "ouvrir": "Menu", "fermer": "Close", "nav": "Main navigation", "navMobile": "Mobile menu" },
   "ancres": { "apropos": "about", "services": "services", "projets": "projects", "parcours": "background", "contact": "contact" },
   "liens": { "apropos": "About", "services": "Services", "projets": "Projects", "parcours": "Background", "contact": "Contact" },
-  "boutons": { "whatsapp": "Chat on WhatsApp", "projets": "See my projects", "projetWhatsapp": "Discuss your project on WhatsApp" },
+  "boutons": { "whatsapp": "Chat on WhatsApp", "projets": "See my projects", "projetWhatsapp": "Discuss your project on WhatsApp", "cv": "Download my CV (PDF)", "cvCourt": "Download as PDF" },
   "photos": {
     "accueil": "Salomé AKPO, arms crossed, in a mustard top, looking to the side",
     "apropos": "Salomé AKPO standing with one hand on the hip, in a pink top and navy trousers",

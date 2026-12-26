@@ -5,6 +5,7 @@ import frProjets from '../content/fr/projets.json';
 import frAvantApres from '../content/fr/avant-apres.json';
 import frParcours from '../content/fr/parcours.json';
 import frCompetences from '../content/fr/competences.json';
+import frCv from '../content/fr/cv.json';
 import frUi from '../content/fr/ui.json';
 import enProfil from '../content/en/profil.json';
 import enServices from '../content/en/services.json';
@@ -12,13 +13,14 @@ import enProjets from '../content/en/projets.json';
 import enAvantApres from '../content/en/avant-apres.json';
 import enParcours from '../content/en/parcours.json';
 import enCompetences from '../content/en/competences.json';
+import enCv from '../content/en/cv.json';
 import enUi from '../content/en/ui.json';
 import type { Section } from '../components/BlocProjet.astro';
 
 export type Langue = 'fr' | 'en';
 
-const fr = { profil: frProfil, services: frServices, projets: frProjets, avantApres: frAvantApres, parcours: frParcours, competences: frCompetences, ui: frUi };
-const en: typeof fr = { profil: enProfil, services: enServices, projets: enProjets, avantApres: enAvantApres, parcours: enParcours, competences: enCompetences, ui: enUi };
+const fr = { profil: frProfil, services: frServices, projets: frProjets, avantApres: frAvantApres, parcours: frParcours, competences: frCompetences, cv: frCv, ui: frUi };
+const en: typeof fr = { profil: enProfil, services: enServices, projets: enProjets, avantApres: enAvantApres, parcours: enParcours, competences: enCompetences, cv: enCv, ui: enUi };
 export const contenu = (lang: Langue) => (lang === 'en' ? en : fr);
 
 /** Remplace {nom}, {auteur}… dans une phrase. */
@@ -28,6 +30,7 @@ export const remplir = (phrase: string, valeurs: Record<string, string>) => phra
 export const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 export const accueil = (lang: Langue) => (lang === 'en' ? `${base}en/` : base);
 export const lienProjet = (lang: Langue, slug: string) => (lang === 'en' ? `${base}en/projects/${slug}/` : `${base}projets/${slug}/`);
+export const lienCv = (lang: Langue) => `${base}cv/${contenu(lang).cv.fichier}`;
 export const whatsapp = (lang: Langue) => {
   const { telephoneWhatsapp, messageWhatsapp } = contenu(lang).profil.contact;
   return `https://wa.me/${telephoneWhatsapp}?text=${encodeURIComponent(messageWhatsapp)}`;

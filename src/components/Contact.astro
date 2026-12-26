@@ -1,5 +1,5 @@
 ---
-import { contenu, whatsapp, type Langue } from '../scripts/i18n';
+import { contenu, lienCv, whatsapp, type Langue } from '../scripts/i18n';
 import { Image } from 'astro:assets';
 import Fantome from './Fantome.astro';
 import photo from '../assets/photos/salome-en-pied.jpg';
@@ -15,6 +15,7 @@ const { contact } = profil;
         <li><a href={whatsapp(lang)}><span>WhatsApp</span>{contact.telephoneAffiche}</a></li>
         <li><a href={`mailto:${contact.email}`}><span>{ui.email}</span>{contact.email}</a></li>
         <li><a href={contact.linkedin}><span>LinkedIn</span>Rêmi Salomé AKPO</a></li>
+        <li><a href={lienCv(lang)} download><span>CV</span>{ui.boutons.cvCourt}</a></li>
       </ul>
     </div>
     <div class="photo">

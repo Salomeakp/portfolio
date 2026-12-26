@@ -15,9 +15,18 @@ Les textes français sont dans `src/content/fr/`, les textes anglais dans `src/c
 | `avant-apres.json` | L'annonce réécrite |
 | `parcours.json` | Expériences et formations |
 | `competences.json` | Compétences |
+| `cv.json` | Expériences détaillées du CV |
 | `ui.json` | Menu, boutons, titres de sections, descriptions des photos |
 
 Les couleurs sont au début de `src/styles/global.css`, les photos dans `src/assets/photos/`.
+
+## Mettre à jour le CV
+
+Les CV en PDF (`public/cv/`) reprennent les textes du site. Après une modification du parcours, des compétences ou de `cv.json`, il faut les refabriquer, avec Google Chrome installé :
+
+```sh
+npm run cv
+```
 
 ## Voir le site sur son ordinateur
 

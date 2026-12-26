@@ -1,0 +1,37 @@
+{
+  "fichier": "CV-Salome-AKPO.pdf",
+  "titreDocument": "CV de Salomé AKPO, Ghostwriter & Stratège LinkedIn",
+  "profil": "J’accompagne les organisations, les marques et les professionnels dans leur communication digitale, institutionnelle et commerciale : stratégie, publications LinkedIn, discours et textes commerciaux.",
+  "titres": { "communication": "Communication et projets", "autres": "Autres expériences", "contact": "Contact", "formation": "Formation", "competences": "Compétences" },
+  "communication": [
+    {
+      "periode": "2025 – Présent",
+      "titre": "Secrétaire générale",
+      "lieu": "Réseau Alumni CELEF-Bénin",
+      "points": [
+        "Rédaction de publications, de contenus institutionnels et de discours pour le FestiSol Borgou-Donga, éditions 2025 et 2026",
+        "Correspondances, comptes rendus et documents organisationnels",
+        "Organisation de réunions et d’événements, relations avec les partenaires"
+      ]
+    },
+    {
+      "periode": "2022 – 2024",
+      "titre": "Membre fondatrice, puis directrice de projet",
+      "lieu": "ONG COKARY ALHERY, Natitingou",
+      "points": [
+        "Direction opérationnelle d’une distribution de kits scolaires en 2024 : environ 30 filles leaders bénéficiaires",
+        "Coaching de jeunes filles : leadership, autonomie, initiation à l’entrepreneuriat"
+      ]
+    },
+    {
+      "periode": "Expérience pratique",
+      "titre": "Communication digitale et marketing commercial",
+      "lieu": "Oré Afrik, produits capillaires et soins naturels",
+      "points": [
+        "Rédaction de messages publicitaires et de contenus promotionnels",
+        "Participation à la gestion des campagnes Facebook et TikTok",
+        "Échanges avec les clientes, prospection et relance sur WhatsApp Business"
+      ]
+    }
+  ]
+}
