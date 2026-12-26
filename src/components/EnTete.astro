@@ -1,16 +1,17 @@
 ---
 import profil from '../content/fr/profil.json';
+import { accueil } from '../scripts/liens';
 const liens = [
-  ['#a-propos', 'À propos'],
-  ['#services', 'Services'],
-  ['#projets', 'Projets'],
-  ['#parcours', 'Parcours'],
-  ['#contact', 'Contact'],
+  [`${accueil}#a-propos`, 'À propos'],
+  [`${accueil}#services`, 'Services'],
+  [`${accueil}#projets`, 'Projets'],
+  [`${accueil}#parcours`, 'Parcours'],
+  [`${accueil}#contact`, 'Contact'],
 ];
 ---
 <header class="sur-violet">
   <div class="cadre barre">
-    <a class="marque" href="#haut">{profil.prenom} {profil.nom}</a>
+    <a class="marque" href={`${accueil}#haut`}>{profil.prenom} {profil.nom}</a>
     <nav class="large" aria-label="Navigation principale">
       <ul>{liens.map(([href, nom]) => <li><a href={href}>{nom}</a></li>)}</ul>
     </nav>

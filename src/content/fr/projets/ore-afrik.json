@@ -1,0 +1,46 @@
+{
+  "ordre": 2,
+  "nom": "Oré Afrik",
+  "ambiance": "sur-or",
+  "tailles": ["29cqw", "25cqw"],
+  "sousTitre": "Faire connaître des soins capillaires et transformer l’intérêt en ventes",
+  "description": "Oré Afrik, produits capillaires et soins naturels : communication digitale, publicité Facebook et TikTok, relation client sur WhatsApp Business.",
+  "faits": [
+    ["Structure", "Oré Afrik"],
+    ["Secteur", "Produits capillaires et soins naturels"],
+    ["Cadre", "Expérience pratique"],
+    ["Outils", "Facebook, TikTok, WhatsApp Business"]
+  ],
+  "sections": [
+    {
+      "type": "texte",
+      "titre": "Le contexte",
+      "paragraphes": [
+        "Oré Afrik commercialise des produits destinés aux soins capillaires.",
+        "J’interviens dans la communication digitale et la promotion commerciale des produits, avec un objectif : renforcer leur visibilité et favoriser l’acquisition de clientes."
+      ]
+    },
+    {
+      "type": "groupes",
+      "titre": "De la publicité à la conversation",
+      "groupes": [
+        {
+          "titre": "Attirer",
+          "lieu": "Facebook et TikTok",
+          "points": ["Gestion de contenus promotionnels", "Rédaction de messages publicitaires et commerciaux", "Participation à la gestion des campagnes publicitaires"]
+        },
+        {
+          "titre": "Échanger",
+          "lieu": "WhatsApp Business",
+          "points": ["Gestion des échanges commerciaux avec les clientes", "Présentation des produits et valorisation des offres"]
+        },
+        {
+          "titre": "Convaincre",
+          "lieu": "Prospection et relance",
+          "points": ["Élaboration de messages de prospection et de relance", "Contribution à la réflexion sur les approches de conversion commerciale"]
+        }
+      ]
+    }
+  ],
+  "competences": ["Communication digitale", "gestion de réseaux sociaux", "rédaction publicitaire", "marketing digital", "gestion de campagnes publicitaires", "relation client", "stratégie de conversion"]
+}

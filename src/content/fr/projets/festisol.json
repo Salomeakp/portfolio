@@ -1,0 +1,47 @@
+{
+  "ordre": 3,
+  "nom": "FestiSol",
+  "ambiance": "sur-nuit",
+  "tailles": ["28cqw", "29cqw"],
+  "sousTitre": "Donner de la voix à la solidarité dans le Borgou et la Donga",
+  "description": "FestiSol Borgou-Donga, éditions 2025 et 2026 : communication associative et coordination au sein du Réseau Alumni CELEF-Bénin.",
+  "faits": [
+    ["Organisation", "Réseau Alumni CELEF-Bénin"],
+    ["Période", "2025–2026"],
+    ["Zone", "Borgou-Donga, Bénin"],
+    ["Fonction", "Secrétaire générale"]
+  ],
+  "sections": [
+    {
+      "type": "texte",
+      "titre": "Le contexte",
+      "paragraphes": [
+        "FestiSol est une initiative qui promeut la solidarité, l’engagement citoyen et les actions en faveur du développement durable.",
+        "Depuis 2025, le Réseau Alumni CELEF-Bénin en est l’organisation référente dans le Nord du Bénin. L’édition 2026 est la deuxième organisée dans cette région sous son leadership."
+      ]
+    },
+    {
+      "type": "groupes",
+      "titre": "Mes deux rôles",
+      "groupes": [
+        {
+          "titre": "Écrire",
+          "lieu": "Communication",
+          "points": ["Publications pour les réseaux sociaux", "Contenus institutionnels et événementiels", "Discours et communications officielles", "Valorisation des activités et des organisations partenaires", "Participation à la production de contenus de visibilité"]
+        },
+        {
+          "titre": "Coordonner",
+          "lieu": "Secrétariat général",
+          "points": ["Préparation et suivi des activités du réseau", "Comptes rendus et documents organisationnels", "Échanges avec les organisations partenaires", "Suivi d’activités et de décisions", "Appui à la coordination des initiatives"]
+        }
+      ],
+      "note": "Les textes ont été validés avec la Vice-présidente du réseau."
+    },
+    {
+      "type": "geant",
+      "titre": "Les activités mises en valeur",
+      "points": ["Lancement officiel à Parakou", "Sensibilisation et reboisement à Bassila", "Fabrication de sacs réutilisables", "Foire des produits locaux"]
+    }
+  ],
+  "competences": ["Rédaction institutionnelle", "rédaction événementielle", "création de contenus", "coordination associative", "suivi organisationnel", "travail collaboratif", "mobilisation communautaire", "collaboration avec les partenaires"]
+}

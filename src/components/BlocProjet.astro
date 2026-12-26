@@ -1,0 +1,100 @@
+---
+// Une section d'étude de cas. Le champ « type » du fichier JSON choisit la mise en page.
+import Fantome from './Fantome.astro';
+interface Groupe { titre: string; lieu: string; points: string[] }
+export interface Section {
+  type: string; titre: string; intro?: string; paragraphes?: string[]; points?: string[];
+  groupes?: Groupe[]; note?: string; avant?: string; chiffre?: string; legende?: string; etapes?: string[][];
+}
+interface Props { section: Section; ambiance: string }
+const { section: s, ambiance } = Astro.props;
+const fond = s.type === 'chiffre' || s.type === 'geant' ? ambiance : 'sur-creme';
+---
+<section class:list={['section', fond, s.type]}>
+  <div class="cadre">
+    {(s.type === 'texte' || s.type === 'liste') && (
+      <div class="deux">
+        <h2>{s.titre}</h2>
+        <div>
+          {s.paragraphes?.map((p) => <p class="grand">{p}</p>)}
+          {s.intro && <p class="grand">{s.intro}</p>}
+          {s.points && <ul class="filets">{s.points.map((p) => <li>{p}</li>)}</ul>}
+        </div>
+      </div>
+    )}
+
+    {s.type === 'groupes' && (
+      <>
+        <h2>{s.titre}</h2>
+        <div class="groupes" style={`--n:${s.groupes!.length}`}>
+          {s.groupes!.map((g) => (
+            <div>
+              <h3><Fantome texte={g.titre} /></h3>
+              <p class="lieu">{g.lieu}</p>
+              <ul class="filets">{g.points.map((p) => <li>{p}</li>)}</ul>
+            </div>
+          ))}
+        </div>
+        {s.note && <p class="note doux">{s.note}</p>}
+      </>
+    )}
+
+    {s.type === 'chiffre' && (
+      <>
+        <div class="resultat">
+          <div><h2>{s.titre}</h2><p class="grand">{s.intro}</p></div>
+          <p class="mesure">
+            <span class="petit">{s.avant}</span>
+            <Fantome texte={s.chiffre!} class="nombre" />
+            <span class="petit">{s.legende}</span>
+          </p>
+        </div>
+        <ol class="etapes">{s.etapes!.map(([t, d]) => <li><h3>{t}</h3><p>{d}</p></li>)}</ol>
+      </>
+    )}
+
+    {s.type === 'geant' && (
+      <>
+        <h2>{s.titre}</h2>
+        <ul class="activites">{s.points!.map((p) => <li><Fantome texte={p} /></li>)}</ul>
+      </>
+    )}
+  </div>
+</section>
+
+<style>
+  h2 { font-size: clamp(2.1rem, 4vw, 3.5rem); }
+  .sur-creme h2 { color: var(--violet); }
+  .sur-creme + .sur-creme { padding-top: 0; }
+  .grand { font-size: clamp(1.2rem, 1.7vw, 1.5rem); line-height: 1.45; max-width: 44ch; }
+  .grand + .grand { margin-top: 1.1rem; }
+  .filets { margin-top: 1.75rem; }
+  .filets li { padding-block: .85rem; border-top: 1px solid var(--filet); }
+
+  .deux { display: grid; gap: 1.75rem; }
+  .groupes { display: grid; gap: 3rem; margin-top: clamp(2.25rem, 4vw, 3.5rem); }
+  .groupes h3 { font-size: clamp(2.75rem, 5vw, 5rem); font-weight: 800; letter-spacing: -.025em; }
+  .lieu { margin-top: .75rem; font: 600 1.25rem/1.2 var(--titre); }
+  .groupes .filets { margin-top: 1.25rem; }
+  .note { margin-top: 2.5rem; }
+
+  .resultat { display: grid; gap: 3rem; }
+  .resultat .grand { margin-top: 1.5rem; }
+  .petit { display: block; font: 600 1.4rem/1.25 var(--titre); max-width: 18em; }
+  .resultat :global(.nombre) { font: 800 clamp(13rem, 60vw, 20rem)/.8 var(--titre); letter-spacing: -.03em; margin-block: 1.25rem 1.75rem; width: max-content; }
+  .etapes { display: grid; gap: 1.5rem; margin-top: clamp(3rem, 6vw, 5rem); }
+  .etapes li { border-top: 3px solid var(--or); padding-top: 1rem; }
+  .etapes h3 { font-size: clamp(1.6rem, 2.4vw, 2.25rem); color: var(--or); }
+  .etapes p { margin-top: .6rem; max-width: 30ch; }
+
+  .activites { margin-top: clamp(2rem, 4vw, 3.5rem); }
+  .activites li { padding-block: 1.25rem; border-top: 1px solid var(--filet); font: 700 clamp(2rem, 5.2vw, 5rem)/1 var(--titre); letter-spacing: -.01em; }
+
+  @media (min-width: 62rem) {
+    .deux { grid-template-columns: 5fr 7fr; gap: clamp(3rem, 6vw, 6rem); }
+    .groupes { grid-template-columns: repeat(var(--n), 1fr); gap: clamp(2.5rem, 4vw, 4rem); }
+    .resultat { grid-template-columns: 1fr 1fr; gap: clamp(3rem, 6vw, 6rem); }
+    .resultat :global(.nombre) { font-size: min(33vw, 32rem); }
+    .etapes { grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+  }
+</style>

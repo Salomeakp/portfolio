@@ -1,0 +1,16 @@
+---
+import profil from '../content/fr/profil.json';
+---
+<footer class="sur-nuit">
+  <div class="cadre">
+    <p>© {new Date().getFullYear()} {profil.nomComplet}</p>
+    <p>{profil.lieu}</p>
+    <p>Photos : SMS PROD</p>
+  </div>
+</footer>
+
+<style>
+  footer { border-top: 1px solid var(--filet); }
+  footer .cadre { display: flex; flex-wrap: wrap; gap: .5rem 2.5rem; padding-block: 1.5rem; font-size: .95rem; }
+  footer p:first-child { margin-right: auto; }
+</style>

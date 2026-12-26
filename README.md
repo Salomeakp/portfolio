@@ -10,7 +10,8 @@ Tous les textes de contenu sont dans `src/content/fr/`. Il suffit de changer ce 
 |---|---|
 | `profil.json` | Nom, titre, accroche, présentation, coordonnées |
 | `services.json` | Les 5 services |
-| `projets.json` | COKARY ALHERY, Oré Afrik, FestiSol |
+| `projets.json` | Résumé des 3 projets sur l'accueil |
+| `projets/` | Une page par projet : `cokary-alhery.json`, `ore-afrik.json`, `festisol.json` |
 | `avant-apres.json` | L'annonce réécrite |
 | `parcours.json` | Expériences et formations |
 | `competences.json` | Compétences |

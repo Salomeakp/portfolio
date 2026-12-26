@@ -1,0 +1,42 @@
+{
+  "ordre": 1,
+  "nom": "COKARY ALHERY",
+  "ambiance": "sur-violet",
+  "tailles": ["24cqw", "13.4cqw"],
+  "sousTitre": "Accompagner des jeunes filles et diriger un projet de terrain",
+  "description": "ONG COKARY ALHERY, Natitingou : encadrement de jeunes filles et direction d’une distribution de kits scolaires à environ 30 filles leaders.",
+  "faits": [
+    ["Organisation", "ONG COKARY ALHERY"],
+    ["Période", "2022–2024"],
+    ["Lieu", "Natitingou, Bénin"],
+    ["Fonction", "Membre fondatrice, puis directrice de projet en 2024"]
+  ],
+  "sections": [
+    {
+      "type": "liste",
+      "titre": "Encadrer des jeunes filles",
+      "intro": "De 2022 à 2024, comme membre fondatrice, j’ai accompagné des jeunes filles pour qu’elles prennent confiance, prennent des initiatives et découvrent l’entrepreneuriat.",
+      "points": [
+        "Coaching et encadrement de jeunes filles",
+        "Développement du leadership, de l’esprit d’initiative et de l’autonomie",
+        "Initiation à des activités génératrices de revenus : fabrication de toffees et d’amuse-bouches",
+        "Encouragement à l’entrepreneuriat et à la valorisation de leurs compétences"
+      ]
+    },
+    {
+      "type": "chiffre",
+      "titre": "Distribuer des kits scolaires, en 2024",
+      "avant": "Environ",
+      "chiffre": "30",
+      "legende": "filles leaders du CEG 1 Natitingou bénéficiaires",
+      "intro": "J’ai assuré la direction opérationnelle de ce projet, sous la supervision de la Directrice exécutive de l’ONG.",
+      "etapes": [
+        ["Préparer", "Participation à la préparation du projet"],
+        ["Coordonner", "Coordination opérationnelle des différentes étapes"],
+        ["Suivre", "Suivi de la mise en œuvre des activités"],
+        ["Distribuer", "Organisation de la distribution des kits scolaires"]
+      ]
+    }
+  ],
+  "competences": ["Gestion de projet", "coordination opérationnelle", "leadership associatif", "encadrement et coaching", "accompagnement des jeunes", "initiation à l’entrepreneuriat", "organisation d’activités"]
+}

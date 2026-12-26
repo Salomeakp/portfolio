@@ -6,9 +6,9 @@ import profil from '../content/fr/profil.json';
 import { whatsapp } from '../scripts/liens';
 ---
 <section class="hero sur-violet" id="haut">
-  <h1>
-    <Fantome texte={profil.prenom} defile={false} class="prenom" />{' '}
-    <Fantome texte={profil.nom} defile={false} class="nom" />
+  <h1 class="au-chargement">
+    <Fantome texte={profil.prenom} defile={false} />{' '}
+    <Fantome texte={profil.nom} defile={false} />
   </h1>
   <div class="intro">
     <p class="titre">{profil.titre}</p>
@@ -31,10 +31,6 @@ import { whatsapp } from '../scripts/liens';
   .titre { font: 600 clamp(1.75rem, 3.3vw, 4rem)/1.05 var(--titre); letter-spacing: -.02em; max-width: 11em; }
   .accroche { margin-top: 1rem; font-size: 1.125rem; max-width: 34ch; }
   .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
-
-  h1 :global(.fantome)::after { animation: remplir 1.1s cubic-bezier(.65, 0, .25, 1) .35s backwards; }
-  h1 :global(.nom)::after { animation-delay: 1.1s; }
-  @keyframes remplir { from { clip-path: inset(-.3em 100% -.3em -.1em); } }
 
   @media (min-width: 62rem) {
     .hero {

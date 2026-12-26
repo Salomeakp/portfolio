@@ -1,5 +1,6 @@
 ---
 import Fantome from './Fantome.astro';
+import { lienProjet } from '../scripts/liens';
 import projets from '../content/fr/projets.json';
 const { cokary, oreafrik, festisol } = projets;
 ---
@@ -14,6 +15,7 @@ const { cokary, oreafrik, festisol } = projets;
           <ul class="infos doux">{cokary.infos.map((i) => <li>{i}</li>)}</ul>
           <p>{cokary.texte}</p>
           <p>{cokary.suite}</p>
+          <a class="lien" href={lienProjet('cokary-alhery')}>Découvrir le projet COKARY ALHERY</a>
         </div>
         <p class="resultat">
           <span class="environ">{cokary.chiffreAvant}</span>
@@ -34,6 +36,7 @@ const { cokary, oreafrik, festisol } = projets;
         <div class="recit">
           <ul class="infos">{oreafrik.infos.map((i) => <li>{i}</li>)}</ul>
           <p>{oreafrik.texte}</p>
+          <a class="lien" href={lienProjet('ore-afrik')}>Découvrir le projet Oré Afrik</a>
         </div>
       </div>
       <div class="canaux">
@@ -50,7 +53,9 @@ const { cokary, oreafrik, festisol } = projets;
           <p class="sous-titre">{festisol.sousTitre}</p>
           <ul class="infos doux">{festisol.infos.map((i) => <li>{i}</li>)}</ul>
         </div>
-        <div class="recit"><p>{festisol.texte}</p><p>{festisol.suite}</p></div>
+        <div class="recit"><p>{festisol.texte}</p><p>{festisol.suite}</p>
+          <a class="lien" href={lienProjet('festisol')}>Découvrir le projet FestiSol</a>
+        </div>
         <div>
           <h4 class="petit">{festisol.activitesTitre}</h4>
           <ul class="activites">{festisol.activites.map((a) => <li>{a}</li>)}</ul>
@@ -65,6 +70,7 @@ const { cokary, oreafrik, festisol } = projets;
   .sous-titre { margin-top: 1rem; font: 600 1.4rem/1.2 var(--titre); letter-spacing: -.01em; max-width: 24ch; }
   .infos { margin-block: 1.25rem 1.5rem; }
   .recit p + p { margin-top: 1rem; }
+  .lien { margin-top: 1rem; }
 
   .cokary { display: grid; gap: 3rem; margin-top: clamp(3rem, 6vw, 5rem); }
   .cokary h3 { color: var(--or); }

@@ -21,13 +21,6 @@ const { contact } = profil;
     </div>
   </div>
 </section>
-<footer class="sur-nuit">
-  <div class="cadre">
-    <p>© {new Date().getFullYear()} {profil.nomComplet}</p>
-    <p>{profil.lieu}</p>
-    <p>Photos : SMS PROD</p>
-  </div>
-</footer>
 
 <style>
   .grille { display: grid; gap: 3rem; padding-top: var(--section); }
@@ -37,8 +30,6 @@ const { contact } = profil;
   li a:hover { color: var(--or); }
   li span { font: 400 1rem/1.4 var(--texte); letter-spacing: 0; color: var(--doux); }
   .photo { margin-inline: calc(var(--marge) * -1); }
-  footer .cadre { display: flex; flex-wrap: wrap; gap: .5rem 2.5rem; padding-block: 1.5rem; font-size: .95rem; }
-  footer p:first-child { margin-right: auto; }
   @media (min-width: 40rem) { li a { grid-template-columns: 8rem 1fr; align-items: baseline; } }
   @media (min-width: 62rem) {
     .grille { grid-template-columns: 7fr 5fr; gap: clamp(3rem, 6vw, 6rem); align-items: end; }
