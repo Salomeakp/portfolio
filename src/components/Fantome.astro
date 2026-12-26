@@ -1,0 +1,6 @@
+---
+// Un mot en contour qui se remplit au défilement. `vide` le laisse en contour.
+interface Props { texte: string; vide?: boolean; defile?: boolean; class?: string }
+const { texte, vide = false, defile = true, class: classe } = Astro.props;
+---
+<span class:list={['fantome', { vide }, classe]} data-texte={texte} data-defile={defile && !vide ? '' : undefined}>{texte}</span>

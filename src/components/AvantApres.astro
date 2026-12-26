@@ -1,0 +1,43 @@
+---
+import Fantome from './Fantome.astro';
+import demo from '../content/fr/avant-apres.json';
+---
+<section class="section sur-creme" id="avant-apres" aria-labelledby="titre-avant-apres">
+  <div class="cadre">
+    <h2 class="titre-section" id="titre-avant-apres">La même annonce, réécrite</h2>
+    <p class="mention doux">{demo.mention}</p>
+    <div class="duo">
+      <div class="avant">
+        <h3><Fantome texte="Avant" vide /></h3>
+        {demo.avant.map((p) => <p>{p}</p>)}
+      </div>
+      <div class="apres sur-violet">
+        <h3><Fantome texte="Après" /></h3>
+        {demo.apres.map((p) => <p>{p}</p>)}
+      </div>
+    </div>
+    <dl>
+      {demo.changements.map((c) => <div><dt>{c.titre}</dt><dd>{c.texte}</dd></div>)}
+    </dl>
+  </div>
+</section>
+
+<style>
+  .mention { margin-top: 1rem; }
+  .duo { display: grid; gap: 3rem; margin-top: clamp(2.5rem, 5vw, 4rem); }
+  h3 { font-size: clamp(3.5rem, 7.5vw, 7rem); font-weight: 800; letter-spacing: -.025em; margin-bottom: 1.75rem; }
+  .duo p + p { margin-top: 1rem; }
+  .avant p { color: var(--doux); max-width: 44ch; }
+  .apres { padding: clamp(1.75rem, 4vw, 4rem); margin-inline: calc(var(--marge) * -1); }
+  .apres p { font-size: clamp(1.2rem, 1.7vw, 1.5rem); line-height: 1.4; max-width: 34ch; }
+  dl { display: grid; gap: 1.5rem; margin-top: 3rem; }
+  dl div { border-top: 1px solid var(--filet); padding-top: 1rem; }
+  dt { font: 700 1.4rem/1.2 var(--titre); letter-spacing: -.01em; color: var(--violet); }
+  dd { margin-top: .35rem; max-width: 36ch; }
+  @media (min-width: 62rem) {
+    .duo { grid-template-columns: 5fr 7fr; gap: clamp(2.5rem, 5vw, 5rem); }
+    .avant { padding-top: clamp(1.75rem, 4vw, 4rem); }
+    .apres { margin-inline: 0; }
+    dl { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; margin-top: 4rem; }
+  }
+</style>

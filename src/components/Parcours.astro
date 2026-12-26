@@ -1,0 +1,62 @@
+---
+import parcours from '../content/fr/parcours.json';
+import competences from '../content/fr/competences.json';
+---
+<section class="section sur-creme" id="parcours">
+  <div class="cadre">
+    <h2 class="titre-section">Parcours</h2>
+    <ol class="experiences">
+      {parcours.experiences.map((e) => (
+        <li>
+          <p class="periode">{e.periode}</p>
+          <div><h3>{e.titre}</h3><p class="doux">{e.lieu}</p></div>
+          <ul>{e.points.map((p) => <li>{p}</li>)}</ul>
+        </li>
+      ))}
+    </ol>
+
+    <div class="bas">
+      <div>
+        <h2 class="sous-section">Formation</h2>
+        <ol class="formations">
+          {parcours.formations.map((f) => (
+            <li>
+              <p class="periode">{f.periode}</p>
+              <div><h3>{f.titre}</h3>{f.lieu && <p class="doux">{f.lieu}</p>}</div>
+            </li>
+          ))}
+        </ol>
+      </div>
+      <div>
+        <h2 class="sous-section">Compétences</h2>
+        {competences.map((c) => (
+          <div class="groupe">
+            <h3>{c.titre}</h3>
+            <ul>{c.liste.map((l) => <li>{l}</li>)}</ul>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .section { padding-top: 0; }
+  .periode { color: var(--violet); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .experiences { margin-top: 2.5rem; }
+  .experiences > li { display: grid; gap: .75rem; padding-block: 1.75rem; border-top: 1px solid var(--filet); }
+  .experiences h3 { font-size: clamp(1.6rem, 2.6vw, 2.25rem); line-height: 1.05; margin-bottom: .5rem; }
+  .bas { display: grid; gap: 4rem; margin-top: clamp(3.5rem, 7vw, 6rem); }
+  .sous-section { font-size: clamp(2rem, 3.6vw, 3rem); margin-bottom: 1.5rem; }
+  .bas h3 { font-size: 1.25rem; line-height: 1.2; letter-spacing: -.01em; }
+  .formations li, .groupe { padding-block: 1.1rem; border-top: 1px solid var(--filet); }
+  .groupe ul { display: flex; flex-wrap: wrap; margin-top: .5rem; }
+  .groupe li:not(:last-child)::after { content: ','; margin-right: .35rem; }
+  @media (min-width: 40rem) {
+    .formations li { display: grid; grid-template-columns: 9.5rem 1fr; gap: 1rem; }
+  }
+  @media (min-width: 62rem) {
+    .experiences > li { grid-template-columns: 3fr 5fr 4fr; gap: 2rem; padding-block: 2.25rem; }
+    .bas { grid-template-columns: 1fr 1fr; gap: clamp(3rem, 6vw, 6rem); }
+  }
+</style>

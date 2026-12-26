@@ -1,0 +1,57 @@
+[
+  {
+    "titre": "Stratégie de communication digitale",
+    "resume": "Savoir à qui vous parlez, pour dire quoi, et quand.",
+    "points": [
+      "Stratégies de communication pour les organisations et les marques",
+      "Identification des objectifs et des publics cibles",
+      "Calendriers éditoriaux",
+      "Planification des publications"
+    ]
+  },
+  {
+    "titre": "Communication et gestion de LinkedIn",
+    "resume": "Un profil clair et des publications régulières, dans votre voix.",
+    "points": [
+      "Optimisation de profils LinkedIn",
+      "Rédaction de publications",
+      "Stratégies de contenu",
+      "Calendriers éditoriaux",
+      "Gestion et animation de comptes"
+    ]
+  },
+  {
+    "titre": "Rédaction et création de contenus",
+    "resume": "Les textes que vous n’avez pas le temps d’écrire.",
+    "points": [
+      "Publications pour les réseaux sociaux",
+      "Textes promotionnels et commerciaux",
+      "Discours et allocutions",
+      "Comptes rendus et rapports d’activités",
+      "Présentations professionnelles et institutionnelles"
+    ]
+  },
+  {
+    "titre": "Communication événementielle et associative",
+    "resume": "Annoncer l’événement, le faire vivre, en garder une trace écrite.",
+    "points": [
+      "Discours et allocutions",
+      "Communiqués et annonces événementielles",
+      "Comptes rendus d’activités et rapports de projets",
+      "Contenus de promotion d’événements",
+      "Coordination de la communication autour d’événements"
+    ]
+  },
+  {
+    "titre": "Communication commerciale et marketing digital",
+    "resume": "Présenter une offre, répondre aux clients, relancer au bon moment.",
+    "points": [
+      "Messages commerciaux pour WhatsApp",
+      "Présentation et valorisation de produits et services",
+      "Textes publicitaires pour Facebook et TikTok",
+      "Gestion de campagnes publicitaires sur les réseaux sociaux",
+      "Prospection et relance de clients",
+      "Animation de comptes WhatsApp Business"
+    ]
+  }
+]

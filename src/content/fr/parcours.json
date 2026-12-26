@@ -1,0 +1,35 @@
+{
+  "experiences": [
+    {
+      "periode": "2025 – Présent",
+      "titre": "Secrétaire générale",
+      "lieu": "Réseau Alumni CELEF-Bénin",
+      "points": ["Coordination administrative du réseau", "Correspondances et comptes rendus", "Organisation de réunions et d’événements", "Suivi des activités et relations avec les partenaires"]
+    },
+    {
+      "periode": "2024 – 2025",
+      "titre": "Stagiaire",
+      "lieu": "Ecobank Bénin, agence de Djougou",
+      "points": ["Accueil et orientation des clients", "Appui administratif et suivi des dossiers", "Appui ponctuel au directeur d’agence", "Classement et archivage"]
+    },
+    {
+      "periode": "2023 – 2024",
+      "titre": "Stagiaire enseignante",
+      "lieu": "CEG d’Application de Porto-Novo et CEG 2 Bohicon",
+      "points": ["Préparation et animation des cours", "Gestion de classe et évaluation"]
+    },
+    {
+      "periode": "2021 – 2024",
+      "titre": "Responsable d’amphithéâtre",
+      "lieu": "École normale supérieure (ENS) de Natitingou",
+      "points": ["Coordination des activités de l’amphithéâtre", "Interface entre les étudiants et l’administration"]
+    }
+  ],
+  "formations": [
+    { "periode": "Juin – Nov. 2026", "titre": "Éducation civique", "lieu": "Konrad-Adenauer-Stiftung" },
+    { "periode": "Fév. – Juin 2026", "titre": "Ghostwriting et communication LinkedIn", "lieu": "YELLOW, formation animée par Mme Amina DAMBABA" },
+    { "periode": "2021 – 2024", "titre": "Licence professionnelle en Physique-Chimie (BAPES)", "lieu": "" },
+    { "periode": "2021", "titre": "Baccalauréat", "lieu": "CEG Danto, Akpro-Missérété" },
+    { "periode": "2017", "titre": "Brevet d’études du premier cycle (BEPC)", "lieu": "CEG Danto" }
+  ]
+}

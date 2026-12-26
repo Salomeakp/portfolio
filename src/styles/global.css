@@ -1,0 +1,72 @@
+:root {
+  --violet: #4a1b6b;
+  --violet-nuit: #2a0e40;
+  --or: #c9a84b;
+  --creme: #f5f0ec;
+  --encre: #1e1326;
+
+  --titre: 'Bricolage Grotesque Variable', 'Arial Narrow', sans-serif;
+  --texte: 'Instrument Sans Variable', system-ui, sans-serif;
+
+  --marge: clamp(1.25rem, 4vw, 4rem);
+  --section: clamp(4.5rem, 10vw, 9rem);
+  --entete: 4.25rem;
+}
+
+/* Chaque section choisit son ambiance ; les composants lisent ces variables. */
+.sur-creme  { --fond: var(--creme);       --trait: var(--encre); --doux: #5b4d66; --fort: var(--violet); --filet: #1e132633; }
+.sur-violet { --fond: var(--violet);      --trait: var(--creme); --doux: #ddd0e4; --fort: var(--or);     --filet: #c9a84b80; }
+.sur-nuit   { --fond: var(--violet-nuit); --trait: var(--creme); --doux: #d3c6da; --fort: var(--creme);  --filet: #c9a84b80; }
+.sur-or     { --fond: var(--or);          --trait: var(--violet-nuit); --doux: var(--violet-nuit); --fort: var(--violet); --filet: #2a0e4066; }
+
+.sur-creme, .sur-violet, .sur-nuit, .sur-or { background: var(--fond); color: var(--trait); }
+
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+
+html { scroll-behavior: smooth; scroll-padding-top: var(--entete); -webkit-text-size-adjust: 100%; }
+body { font: 400 1.0625rem/1.6 var(--texte); background: var(--creme); color: var(--encre); }
+img { display: block; width: 100%; height: auto; }
+ul, ol { list-style: none; padding: 0; }
+a { color: inherit; text-underline-offset: .25em; text-decoration-thickness: 1px; }
+h1, h2, h3, h4 { font-family: var(--titre); line-height: 1; letter-spacing: -.03em; font-weight: 700; text-wrap: balance; }
+p { max-width: 62ch; text-wrap: pretty; }
+:focus-visible { outline: 3px solid var(--fort, var(--violet)); outline-offset: 4px; }
+::selection { background: var(--or); color: var(--violet-nuit); }
+
+.cadre { width: 100%; max-width: 92rem; margin-inline: auto; padding-inline: var(--marge); }
+.section { padding-block: var(--section); }
+.titre-section { font-size: clamp(2.5rem, 5.5vw, 4.75rem); }
+.doux { color: var(--doux); }
+
+.evitement { position: absolute; left: 1rem; top: -5rem; z-index: 20; padding: .75rem 1rem; background: var(--or); color: var(--violet-nuit); }
+.evitement:focus { top: 1rem; }
+
+.bouton {
+  display: inline-flex; align-items: center; min-height: 3.25rem; padding: .75rem 1.5rem;
+  border: 1.5px solid var(--or); border-radius: 4px; font-weight: 600; text-decoration: none;
+  transition: background-color .2s, color .2s;
+}
+.bouton-plein { background: var(--or); color: var(--violet-nuit); }
+.bouton-plein:hover { background: var(--creme); border-color: var(--creme); }
+.bouton-vide:hover { background: var(--or); color: var(--violet-nuit); }
+
+/* Le mot fantôme : un contour, qu'une seconde couche vient remplir.
+   --p (0 % à 100 %) est piloté par scripts/fantome.js.
+   Sans JavaScript, ou si les animations sont réduites, le mot est plein. */
+.fantome {
+  position: relative; display: block; color: var(--fond);
+  -webkit-text-stroke: max(1.5px, .018em) var(--fort); paint-order: stroke fill;
+}
+.fantome::after {
+  content: attr(data-texte); content: attr(data-texte) / '';
+  position: absolute; inset: 0; color: var(--fort);
+  /* marge négative : les accents et les jambages ne doivent pas être coupés */
+  clip-path: inset(-.3em calc(100% - var(--p, 100%) * 1.1) -.3em -.1em);
+}
+.fantome.vide::after { content: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

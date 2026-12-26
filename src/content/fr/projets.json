@@ -1,0 +1,36 @@
+{
+  "cokary": {
+    "nom": "COKARY ALHERY",
+    "sousTitre": "Accompagnement de jeunes filles et direction de projet",
+    "infos": ["ONG COKARY ALHERY", "Natitingou, 2022–2024", "Membre fondatrice"],
+    "chiffreAvant": "Environ",
+    "chiffre": "30",
+    "chiffreLegende": "filles leaders bénéficiaires de la distribution de kits scolaires au CEG 1 Natitingou en 2024.",
+    "texte": "Directrice de projet, j’ai assuré la direction opérationnelle de cette distribution, sous la supervision de la Directrice exécutive de l’ONG : préparation, coordination des étapes, suivi et remise des kits.",
+    "suite": "De 2022 à 2024, j’ai aussi encadré des jeunes filles : leadership, autonomie, et premières activités génératrices de revenus par la fabrication de toffees et d’amuse-bouches."
+  },
+  "oreafrik": {
+    "nom": "Oré Afrik",
+    "sousTitre": "Communication digitale et marketing commercial",
+    "infos": ["Produits capillaires et soins naturels", "Expérience pratique"],
+    "texte": "J’interviens dans la communication digitale et la promotion des produits, pour renforcer leur visibilité et favoriser l’acquisition de clientes.",
+    "canaux": [
+      { "nom": "Facebook & TikTok", "role": "Contenus promotionnels, messages publicitaires et participation à la gestion des campagnes." },
+      { "nom": "WhatsApp Business", "role": "Échanges avec les clientes, présentation des produits, prospection et relance." }
+    ]
+  },
+  "festisol": {
+    "nom": "FestiSol",
+    "sousTitre": "Communication associative et coordination, Borgou-Donga",
+    "infos": ["Réseau Alumni CELEF-Bénin", "Éditions 2025 et 2026", "Secrétaire générale"],
+    "texte": "FestiSol promeut la solidarité, l’engagement citoyen et le développement durable. Le Réseau Alumni CELEF-Bénin en est l’organisation référente dans le Nord du Bénin depuis 2025.",
+    "suite": "J’ai rédigé des publications, des contenus institutionnels et des discours. Les textes ont été validés avec la Vice-présidente du réseau.",
+    "activitesTitre": "Activités mises en valeur",
+    "activites": [
+      "Lancement officiel à Parakou",
+      "Sensibilisation et reboisement à Bassila",
+      "Ateliers de sacs réutilisables",
+      "Foire des produits locaux"
+    ]
+  }
+}

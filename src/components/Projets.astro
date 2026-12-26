@@ -1,0 +1,100 @@
+---
+import Fantome from './Fantome.astro';
+import projets from '../content/fr/projets.json';
+const { cokary, oreafrik, festisol } = projets;
+---
+<section id="projets" aria-labelledby="titre-projets">
+  <article class="section sur-violet">
+    <div class="cadre">
+      <h2 class="titre-section" id="titre-projets">Projets</h2>
+      <div class="cokary">
+        <div class="recit">
+          <h3>{cokary.nom}</h3>
+          <p class="sous-titre">{cokary.sousTitre}</p>
+          <ul class="infos doux">{cokary.infos.map((i) => <li>{i}</li>)}</ul>
+          <p>{cokary.texte}</p>
+          <p>{cokary.suite}</p>
+        </div>
+        <p class="resultat">
+          <span class="environ">{cokary.chiffreAvant}</span>
+          <Fantome texte={cokary.chiffre} class="chiffre" />
+          <span class="legende">{cokary.chiffreLegende}</span>
+        </p>
+      </div>
+    </div>
+  </article>
+
+  <article class="section sur-or">
+    <div class="cadre">
+      <div class="ore">
+        <div>
+          <h3 class="geant">{oreafrik.nom}</h3>
+          <p class="sous-titre">{oreafrik.sousTitre}</p>
+        </div>
+        <div class="recit">
+          <ul class="infos">{oreafrik.infos.map((i) => <li>{i}</li>)}</ul>
+          <p>{oreafrik.texte}</p>
+        </div>
+      </div>
+      <div class="canaux">
+        {oreafrik.canaux.map((c) => <div><h4>{c.nom}</h4><p>{c.role}</p></div>)}
+      </div>
+    </div>
+  </article>
+
+  <article class="section sur-nuit">
+    <div class="cadre">
+      <h3 class="festisol"><Fantome texte={festisol.nom} /></h3>
+      <div class="colonnes">
+        <div>
+          <p class="sous-titre">{festisol.sousTitre}</p>
+          <ul class="infos doux">{festisol.infos.map((i) => <li>{i}</li>)}</ul>
+        </div>
+        <div class="recit"><p>{festisol.texte}</p><p>{festisol.suite}</p></div>
+        <div>
+          <h4 class="petit">{festisol.activitesTitre}</h4>
+          <ul class="activites">{festisol.activites.map((a) => <li>{a}</li>)}</ul>
+        </div>
+      </div>
+    </div>
+  </article>
+</section>
+
+<style>
+  h3 { font-size: clamp(2.5rem, 5vw, 4.5rem); font-weight: 800; }
+  .sous-titre { margin-top: 1rem; font: 600 1.4rem/1.2 var(--titre); letter-spacing: -.01em; max-width: 24ch; }
+  .infos { margin-block: 1.25rem 1.5rem; }
+  .recit p + p { margin-top: 1rem; }
+
+  .cokary { display: grid; gap: 3rem; margin-top: clamp(3rem, 6vw, 5rem); }
+  .cokary h3 { color: var(--or); }
+  .resultat { max-width: none; }
+  .environ { display: block; font: 600 1.4rem/1 var(--titre); }
+  .resultat :global(.chiffre) { font: 800 clamp(13rem, 60vw, 20rem)/.8 var(--titre); letter-spacing: -.03em; margin-block: 1.25rem 1.75rem; width: max-content; }
+  .legende { display: block; max-width: 34ch; font-size: 1.2rem; line-height: 1.4; }
+
+  .ore { display: grid; gap: 2rem; }
+  .geant { font-size: clamp(4rem, 11vw, 10.5rem); line-height: .85; letter-spacing: -.025em; color: var(--violet); }
+  .ore .infos { margin-top: 0; }
+  .canaux { display: grid; gap: 2.5rem; margin-top: clamp(3rem, 6vw, 5rem); }
+  .canaux > div { border-top: 3px solid var(--violet); padding-top: 1.25rem; }
+  .canaux h4 { font-size: clamp(1.75rem, 3.3vw, 3rem); color: var(--violet); }
+  .canaux p { margin-top: .9rem; max-width: 40ch; }
+
+  .festisol { font-size: 22vw; line-height: .85; letter-spacing: -.025em; }
+  .colonnes { display: grid; gap: 2.5rem; margin-top: clamp(2.5rem, 5vw, 4.5rem); }
+  .colonnes .sous-titre { margin-top: 0; }
+  .petit { font-size: 1.4rem; line-height: 1.2; letter-spacing: -.01em; color: var(--or); }
+  .activites { margin-top: .75rem; }
+  .activites li { padding-block: .7rem; border-top: 1px solid var(--filet); }
+  .activites li:first-child { border-top: 0; }
+
+  @media (min-width: 62rem) {
+    .cokary { grid-template-columns: 1fr 1fr; gap: clamp(3rem, 6vw, 6rem); align-items: end; }
+    .resultat :global(.chiffre) { font-size: min(35vw, 34rem); }
+    .ore { grid-template-columns: 7fr 5fr; gap: clamp(3rem, 6vw, 6rem); align-items: end; }
+    .canaux { grid-template-columns: 1fr 1fr; gap: clamp(3rem, 6vw, 6rem); }
+    .festisol { font-size: min(21vw, 20rem); }
+    .colonnes { grid-template-columns: 3fr 5fr 4fr; gap: clamp(2.5rem, 5vw, 5rem); }
+  }
+</style>

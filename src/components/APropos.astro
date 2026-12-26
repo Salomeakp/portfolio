@@ -1,0 +1,29 @@
+---
+import { Image } from 'astro:assets';
+import Fantome from './Fantome.astro';
+import photo from '../assets/photos/salome-haut-rose.jpg';
+import profil from '../content/fr/profil.json';
+const [debut, fin] = profil.apropos.phrase;
+---
+<section class="section sur-creme" id="a-propos">
+  <div class="cadre grille">
+    <div class="photo">
+      <Image src={photo} alt="Salomé AKPO debout, une main sur la hanche, en haut rose et pantalon bleu nuit" widths={[480, 800, 1280]} sizes="(min-width: 62rem) 38vw, 92vw" quality={88} />
+    </div>
+    <div class="texte">
+      <h2><span class="debut">{debut}</span>{' '}<Fantome texte={fin} /></h2>
+      {profil.apropos.paragraphes.map((p) => <p>{p}</p>)}
+    </div>
+  </div>
+</section>
+
+<style>
+  .grille { display: grid; gap: 2.5rem; }
+  h2 { font-size: clamp(2.9rem, 6.2vw, 6.25rem); font-weight: 800; line-height: .95; letter-spacing: -.03em; margin-bottom: 2.25rem; }
+  .debut { display: block; color: var(--fort); }
+  .texte p + p { margin-top: 1rem; }
+  .texte p:first-of-type { font-size: 1.3rem; line-height: 1.45; }
+  @media (min-width: 62rem) {
+    .grille { grid-template-columns: 5fr 7fr; gap: clamp(3rem, 6vw, 6rem); align-items: end; }
+  }
+</style>

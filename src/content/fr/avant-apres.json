@@ -1,0 +1,22 @@
+{
+  "mention": "Exemple de démonstration écrit pour ce site. L’annonce et la structure sont fictives.",
+  "avant": [
+    "Bonjour à tous,",
+    "Nous avons l’immense plaisir de vous annoncer que notre structure organise une formation sur la gestion de stock à l’endroit des commerçants.",
+    "Cette formation très enrichissante permettra aux participants de renforcer leurs capacités dans ce domaine important.",
+    "Les places sont limitées. Inscrivez-vous massivement !",
+    "Merci."
+  ],
+  "apres": [
+    "Une cliente demande un produit. Vous êtes sûr de l’avoir.",
+    "Vous cherchez dix minutes. Elle s’en va.",
+    "Le soir, vous le retrouvez au fond de la réserve.",
+    "Samedi matin, nous réunissons des commerçants pour apprendre à suivre un stock : savoir ce qu’il reste, repérer ce qui dort, commander avant la rupture.",
+    "Pour réserver votre place, écrivez STOCK en commentaire."
+  ],
+  "changements": [
+    { "titre": "L’ouverture", "texte": "Une scène que le lecteur a déjà vécue remplace la formule de politesse." },
+    { "titre": "Le contenu", "texte": "Trois choses à apprendre remplacent « très enrichissante »." },
+    { "titre": "L’appel à l’action", "texte": "Un seul geste, simple à faire tout de suite." }
+  ]
+}

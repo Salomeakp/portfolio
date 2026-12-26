@@ -1,0 +1,41 @@
+---
+import profil from '../content/fr/profil.json';
+const liens = [
+  ['#a-propos', 'À propos'],
+  ['#services', 'Services'],
+  ['#projets', 'Projets'],
+  ['#parcours', 'Parcours'],
+  ['#contact', 'Contact'],
+];
+---
+<header class="sur-violet">
+  <div class="cadre barre">
+    <a class="marque" href="#haut">{profil.prenom} {profil.nom}</a>
+    <nav class="large" aria-label="Navigation principale">
+      <ul>{liens.map(([href, nom]) => <li><a href={href}>{nom}</a></li>)}</ul>
+    </nav>
+    <button class="ouvrir" type="button" popovertarget="menu">Menu</button>
+  </div>
+  <div id="menu" class="sur-violet" popover>
+    <button class="fermer" type="button" popovertarget="menu" popovertargetaction="hide">Fermer</button>
+    <nav aria-label="Menu mobile">
+      <ul>{liens.map(([href, nom]) => <li><a href={href}>{nom}</a></li>)}</ul>
+    </nav>
+  </div>
+</header>
+
+<style>
+  header { position: sticky; top: 0; z-index: 10; }
+  .barre { display: flex; justify-content: space-between; align-items: center; height: var(--entete); }
+  .marque { font: 700 1.25rem/1 var(--titre); letter-spacing: -.02em; text-decoration: none; padding-block: .75rem; }
+  .large ul { display: flex; gap: 2rem; }
+  .large a { display: block; padding-block: .75rem; text-decoration: none; font-weight: 500; }
+  .large a:hover { text-decoration: underline; text-decoration-color: var(--or); text-decoration-thickness: 2px; }
+  button { font: 600 1rem/1 var(--texte); color: inherit; background: none; border: 0; padding: .9rem 0 .9rem 1rem; cursor: pointer; }
+  .ouvrir { display: none; }
+  #menu { position: fixed; inset: 0; width: 100%; height: 100dvh; max-width: none; max-height: none; border: 0; padding: 0 var(--marge); }
+  .fermer { display: flex; align-items: center; height: var(--entete); margin-left: auto; }
+  #menu li { border-top: 1px solid var(--filet); }
+  #menu li a { display: block; padding-block: 1.1rem; font: 700 clamp(2.25rem, 11vw, 3.5rem)/1 var(--titre); letter-spacing: -.03em; text-decoration: none; }
+  @media (max-width: 47.99rem) { .large { display: none; } .ouvrir { display: block; } }
+</style>
