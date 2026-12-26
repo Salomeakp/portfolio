@@ -1,0 +1,25 @@
+{
+  "prenom": "Salomé",
+  "nom": "AKPO",
+  "nomComplet": "AKPO Toto Rêmi Salomé",
+  "titre": "Ghostwriter & LinkedIn Strategist",
+  "accroche": "Words that bring out expertise. Strategies that get it noticed.",
+  "description": "Salomé AKPO, ghostwriter and LinkedIn strategist in Porto-Novo, Benin. LinkedIn posts, speeches, sales copy and digital communication strategy.",
+  "lieu": "Porto-Novo, Benin",
+  "contact": {
+    "email": "akporemi485@gmail.com",
+    "telephoneAffiche": "+229 01 54 14 06 97",
+    "telephoneWhatsapp": "2290154140697",
+    "messageWhatsapp": "Hello Salomé, I have just visited your portfolio and I would like to talk to you about a project.",
+    "linkedin": "https://www.linkedin.com/in/r%C3%AAmi-salom%C3%A9-akpo-956b20362"
+  },
+  "apropos": {
+    "phrase": ["You have the expertise.", "I write the words."],
+    "paragraphes": [
+      "I help organisations, brands and professionals plan and deliver their digital, institutional and commercial communication.",
+      "My first training was in science: a professional bachelor’s degree in physics and chemistry, followed by a course in ghostwriting and LinkedIn communication. Along the way, I taught, interned at a bank branch and helped found an NGO that supports girls.",
+      "Today, I am also Secretary General of the CELEF-Benin Alumni Network."
+    ]
+  },
+  "contactPhrase": "Let’s give your expertise a voice."
+}

@@ -1,0 +1,15 @@
+{
+  "experiences": [
+    { "periode": "2025 – Present", "titre": "Secretary General", "lieu": "CELEF-Benin Alumni Network", "points": ["Administrative coordination of the network", "Correspondence and minutes", "Organisation of meetings and events", "Activity monitoring and partner relations"] },
+    { "periode": "2024 – 2025", "titre": "Intern", "lieu": "Ecobank Benin, Djougou branch", "points": ["Welcoming and directing customers", "Administrative support and file monitoring", "Occasional support to the branch manager", "Filing and archiving"] },
+    { "periode": "2023 – 2024", "titre": "Trainee teacher", "lieu": "CEG d’Application in Porto-Novo and CEG 2 Bohicon, secondary schools", "points": ["Preparing and teaching lessons", "Classroom management and assessment"] },
+    { "periode": "2021 – 2024", "titre": "Lecture hall representative", "lieu": "École normale supérieure (ENS), Natitingou", "points": ["Coordination of lecture hall activities", "Link between students and the administration"] }
+  ],
+  "formations": [
+    { "periode": "June – Nov. 2026", "titre": "Civic education", "lieu": "Konrad-Adenauer-Stiftung" },
+    { "periode": "Feb. – June 2026", "titre": "Ghostwriting and LinkedIn communication", "lieu": "YELLOW, course led by Amina DAMBABA" },
+    { "periode": "2021 – 2024", "titre": "Professional bachelor’s degree in Physics and Chemistry (BAPES)", "lieu": "" },
+    { "periode": "2021", "titre": "Baccalauréat, secondary school leaving certificate", "lieu": "CEG Danto, Akpro-Missérété" },
+    { "periode": "2017", "titre": "BEPC, lower secondary certificate", "lieu": "CEG Danto" }
+  ]
+}

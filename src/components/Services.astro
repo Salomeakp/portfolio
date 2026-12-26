@@ -1,9 +1,11 @@
 ---
-import services from '../content/fr/services.json';
+import { contenu, type Langue } from '../scripts/i18n';
+const { lang } = Astro.props as { lang: Langue };
+const { services, ui } = contenu(lang);
 ---
-<section class="section sur-creme" id="services">
+<section class="section sur-creme" id={ui.ancres.services}>
   <div class="cadre">
-    <h2 class="titre-section">Services</h2>
+    <h2 class="titre-section">{ui.liens.services}</h2>
     <div class="liste">
       {services.map((s, i) => (
         <details name="services" open={i === 0}>

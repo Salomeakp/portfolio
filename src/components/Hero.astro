@@ -1,9 +1,10 @@
 ---
+import { contenu, whatsapp, type Langue } from '../scripts/i18n';
 import { Image } from 'astro:assets';
 import Fantome from './Fantome.astro';
 import photo from '../assets/photos/salome-bras-croises.jpg';
-import profil from '../content/fr/profil.json';
-import { whatsapp } from '../scripts/liens';
+const { lang } = Astro.props as { lang: Langue };
+const { profil, ui } = contenu(lang);
 ---
 <section class="hero sur-violet" id="haut">
   <h1 class="au-chargement">
@@ -14,12 +15,12 @@ import { whatsapp } from '../scripts/liens';
     <p class="titre">{profil.titre}</p>
     <p class="accroche doux">{profil.accroche}</p>
     <div class="actions">
-      <a class="bouton bouton-plein" href={whatsapp}>Discuter sur WhatsApp</a>
-      <a class="bouton bouton-vide" href="#projets">Voir mes projets</a>
+      <a class="bouton bouton-plein" href={whatsapp(lang)}>{ui.boutons.whatsapp}</a>
+      <a class="bouton bouton-vide" href={`#${ui.ancres.projets}`}>{ui.boutons.projets}</a>
     </div>
   </div>
   <div class="photo">
-    <Image src={photo} alt="Salomé AKPO, bras croisés, en haut moutarde, le regard tourné vers le côté" widths={[480, 800, 1280]} sizes="(min-width: 62rem) 55vw, 100vw" quality={88} loading="eager" fetchpriority="high" />
+    <Image src={photo} alt={ui.photos.accueil} widths={[480, 800, 1280]} sizes="(min-width: 62rem) 55vw, 100vw" quality={88} loading="eager" fetchpriority="high" />
   </div>
 </section>
 

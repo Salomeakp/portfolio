@@ -1,0 +1,78 @@
+---
+import Base from '../layouts/Base.astro';
+import EnTete from './EnTete.astro';
+import Fantome from './Fantome.astro';
+import BlocProjet from './BlocProjet.astro';
+import Pied from './Pied.astro';
+import { accueil, contenu, lienProjet, remplir, whatsapp, type Langue, type Projet } from '../scripts/i18n';
+
+interface Props { lang: Langue; slug: string; projet: Projet; suivant: { slug: string; projet: Projet } }
+const { lang, slug, projet, suivant } = Astro.props;
+const { profil, ui } = contenu(lang);
+const autre = lienProjet(lang === 'fr' ? 'en' : 'fr', slug);
+const titre = remplir(ui.titreProjet, { nom: projet.nom, auteur: `${profil.prenom} ${profil.nom}` });
+const [mobile, bureau] = projet.tailles;
+---
+<Base lang={lang} autre={autre} titre={titre} description={projet.description}>
+  <EnTete lang={lang} autre={autre} />
+  <main id="contenu">
+    <section class:list={['ouverture', projet.ambiance]}>
+      <div class="cadre">
+        <a class="lien" href={`${accueil(lang)}#${ui.ancres.projets}`}>{ui.tousProjets}</a>
+        <h1 class="au-chargement" style={`--mobile:${mobile};--bureau:${bureau}`}>
+          {projet.nom.split(' ').map((mot) => <><Fantome texte={mot} defile={false} />{' '}</>)}
+        </h1>
+        <p class="sous-titre">{projet.sousTitre}</p>
+        <dl>{projet.faits.map(([nom, valeur]) => <div><dt>{nom}</dt><dd>{valeur}</dd></div>)}</dl>
+      </div>
+    </section>
+
+    {projet.sections.map((section) => <BlocProjet section={section} ambiance={projet.ambiance} />)}
+
+    <section class="section sur-creme fin">
+      <div class="cadre deux">
+        <h2>{ui.titres.competencesProjet}</h2>
+        <div>
+          <ul>{projet.competences.map((c) => <li>{c}</li>)}</ul>
+          <a class="bouton bouton-plein" href={whatsapp(lang)}>{ui.boutons.projetWhatsapp}</a>
+        </div>
+      </div>
+    </section>
+
+    <a class:list={['suivant', suivant.projet.ambiance]} href={lienProjet(lang, suivant.slug)}>
+      <span class="cadre">
+        <span class="etiquette">{ui.projetSuivant}</span>
+        <Fantome texte={suivant.projet.nom} class="nom" />
+      </span>
+    </a>
+  </main>
+  <Pied lang={lang} />
+</Base>
+
+<style>
+  .ouverture { padding-block: clamp(1.25rem, 2.5vw, 2.25rem) clamp(2.5rem, 4vw, 4rem); overflow: clip; }
+  /* Tailles en cqw : le nom suit la largeur du contenu, pas celle de l'écran. */
+  .ouverture .cadre { container-type: inline-size; }
+  h1 { display: flex; flex-wrap: wrap; column-gap: .24em; margin-top: clamp(1.5rem, 3vw, 2.5rem); font-size: var(--mobile); font-weight: 800; line-height: .92; letter-spacing: -.025em; }
+  .sous-titre { margin-top: 1.5rem; font: 600 clamp(1.6rem, 3vw, 2.75rem)/1.1 var(--titre); letter-spacing: -.02em; max-width: 22em; text-wrap: balance; }
+  dl { display: grid; gap: 1rem; margin-top: clamp(2rem, 4vw, 3.5rem); }
+  dl div { border-top: 1px solid var(--filet); padding-top: .8rem; }
+  dt { color: var(--doux); }
+  dd { font-weight: 600; max-width: 26ch; }
+
+  h2 { font-size: clamp(2.1rem, 4vw, 3.5rem); color: var(--violet); }
+  .deux { display: grid; gap: 1.75rem; }
+  .fin ul { display: flex; flex-wrap: wrap; font-size: clamp(1.2rem, 1.7vw, 1.5rem); line-height: 1.5; }
+  .fin li:not(:last-child)::after { content: ','; margin-right: .35rem; }
+  .fin .bouton { margin-top: 2rem; }
+
+  .suivant { display: block; padding-block: clamp(2.5rem, 5vw, 4.5rem); text-decoration: none; }
+  .suivant:focus-visible { outline-offset: -8px; }
+  .suivant .cadre, .etiquette { display: block; }
+  .etiquette { font: 600 1.4rem/1.2 var(--titre); margin-bottom: 1rem; }
+  .suivant:hover .etiquette { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .25em; }
+  .suivant :global(.nom) { font: 800 clamp(2.6rem, 10vw, 10rem)/.95 var(--titre); letter-spacing: -.025em; }
+
+  @media (min-width: 48rem) { dl { grid-template-columns: repeat(4, 1fr); gap: 2rem; } h1 { font-size: var(--bureau); } }
+  @media (min-width: 62rem) { .deux { grid-template-columns: 5fr 7fr; gap: clamp(3rem, 6vw, 6rem); } }
+</style>

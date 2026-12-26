@@ -1,25 +1,23 @@
 ---
-import profil from '../content/fr/profil.json';
-import { accueil } from '../scripts/liens';
-const liens = [
-  [`${accueil}#a-propos`, 'À propos'],
-  [`${accueil}#services`, 'Services'],
-  [`${accueil}#projets`, 'Projets'],
-  [`${accueil}#parcours`, 'Parcours'],
-  [`${accueil}#contact`, 'Contact'],
-];
+import { accueil, contenu, type Langue } from '../scripts/i18n';
+// `autre` : adresse de la même page dans l'autre langue
+const { lang, autre } = Astro.props as { lang: Langue; autre: string };
+const { profil, ui } = contenu(lang);
+const cles = ['apropos', 'services', 'projets', 'parcours', 'contact'] as const;
+const liens = cles.map((c) => [`${accueil(lang)}#${ui.ancres[c]}`, ui.liens[c]]);
 ---
 <header class="sur-violet">
   <div class="cadre barre">
-    <a class="marque" href={`${accueil}#haut`}>{profil.prenom} {profil.nom}</a>
-    <nav class="large" aria-label="Navigation principale">
+    <a class="marque" href={`${accueil(lang)}#haut`}>{profil.prenom} {profil.nom}</a>
+    <nav class="large" aria-label={ui.menu.nav}>
       <ul>{liens.map(([href, nom]) => <li><a href={href}>{nom}</a></li>)}</ul>
     </nav>
-    <button class="ouvrir" type="button" popovertarget="menu">Menu</button>
+    <a class="langue" href={autre} hreflang={ui.autreLangue.code} lang={ui.autreLangue.code}>{ui.autreLangue.nom}</a>
+    <button class="ouvrir" type="button" popovertarget="menu">{ui.menu.ouvrir}</button>
   </div>
   <div id="menu" class="sur-violet" popover>
-    <button class="fermer" type="button" popovertarget="menu" popovertargetaction="hide">Fermer</button>
-    <nav aria-label="Menu mobile">
+    <button class="fermer" type="button" popovertarget="menu" popovertargetaction="hide">{ui.menu.fermer}</button>
+    <nav aria-label={ui.menu.navMobile}>
       <ul>{liens.map(([href, nom]) => <li><a href={href}>{nom}</a></li>)}</ul>
     </nav>
   </div>
@@ -29,6 +27,9 @@ const liens = [
   header { position: sticky; top: 0; z-index: 10; }
   .barre { display: flex; justify-content: space-between; align-items: center; height: var(--entete); }
   .marque { font: 700 1.25rem/1 var(--titre); letter-spacing: -.02em; text-decoration: none; padding-block: .75rem; }
+  .large { margin-left: auto; }
+  .langue { margin-left: 2rem; padding-block: .75rem; font-weight: 600; text-decoration-color: var(--or); text-decoration-thickness: 2px; }
+  .langue:hover { color: var(--or); }
   .large ul { display: flex; gap: 2rem; }
   .large a { display: block; padding-block: .75rem; text-decoration: none; font-weight: 500; }
   .large a:hover { text-decoration: underline; text-decoration-color: var(--or); text-decoration-thickness: 2px; }
@@ -38,5 +39,5 @@ const liens = [
   .fermer { display: flex; align-items: center; height: var(--entete); margin-left: auto; }
   #menu li { border-top: 1px solid var(--filet); }
   #menu li a { display: block; padding-block: 1.1rem; font: 700 clamp(2.25rem, 11vw, 3.5rem)/1 var(--titre); letter-spacing: -.03em; text-decoration: none; }
-  @media (max-width: 47.99rem) { .large { display: none; } .ouvrir { display: block; } }
+  @media (max-width: 47.99rem) { .large { display: none; } .ouvrir { display: block; } .langue { margin-left: auto; } }
 </style>

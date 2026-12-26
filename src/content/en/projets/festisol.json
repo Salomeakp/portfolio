@@ -1,0 +1,27 @@
+{
+  "ordre": 3,
+  "nom": "FestiSol",
+  "ambiance": "sur-nuit",
+  "tailles": ["28cqw", "29cqw"],
+  "sousTitre": "Giving solidarity a voice in Borgou and Donga",
+  "description": "FestiSol Borgou-Donga, 2025 and 2026 editions: non-profit communication and coordination within the CELEF-Benin Alumni Network.",
+  "faits": [["Organisation", "CELEF-Benin Alumni Network"], ["Period", "2025–2026"], ["Area", "Borgou-Donga, Benin"], ["Role", "Secretary General"]],
+  "sections": [
+    {
+      "type": "texte",
+      "titre": "The context",
+      "paragraphes": ["FestiSol is an initiative that promotes solidarity, civic engagement and action for sustainable development.", "The CELEF-Benin Alumni Network has been its lead organisation in northern Benin since 2025. The 2026 edition is the second held in the region under its leadership."]
+    },
+    {
+      "type": "groupes",
+      "titre": "My two roles",
+      "groupes": [
+        { "titre": "Write", "lieu": "Communication", "points": ["Social media posts", "Institutional and event content", "Speeches and official communications", "Showcasing activities and partner organisations", "Contributing to visibility content"] },
+        { "titre": "Coordinate", "lieu": "General secretariat", "points": ["Preparing and monitoring network activities", "Minutes and organisational documents", "Liaising with partner organisations", "Following up on activities and decisions", "Supporting the coordination of initiatives"] }
+      ],
+      "note": "The texts were approved with the network’s Vice-President."
+    },
+    { "type": "geant", "titre": "Activities showcased", "points": ["Official launch in Parakou", "Awareness and tree planting in Bassila", "Making reusable bags", "Local products fair"] }
+  ],
+  "competences": ["Institutional writing", "event writing", "content creation", "non-profit coordination", "organisational follow-up", "teamwork", "community mobilisation", "partner collaboration"]
+}

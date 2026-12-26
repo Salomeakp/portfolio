@@ -1,0 +1,31 @@
+{
+  "cokary": {
+    "nom": "COKARY ALHERY",
+    "sousTitre": "Mentoring girls and leading a project",
+    "infos": ["COKARY ALHERY, NGO", "Natitingou, 2022–2024", "Founding member"],
+    "chiffreAvant": "About",
+    "chiffre": "30",
+    "chiffreLegende": "girl leaders received school kits at CEG 1 Natitingou, a public secondary school, in 2024.",
+    "texte": "As project director, I led the distribution on the ground under the supervision of the NGO’s Executive Director: preparation, coordination, monitoring and handing out the kits.",
+    "suite": "From 2022 to 2024, I also mentored girls in leadership and independence, and introduced them to earning an income by making toffees and snacks."
+  },
+  "oreafrik": {
+    "nom": "Oré Afrik",
+    "sousTitre": "Digital communication and sales marketing",
+    "infos": ["Hair products and natural care", "Hands-on experience"],
+    "texte": "I work on digital communication and product promotion, to make the products more visible and help bring in new customers.",
+    "canaux": [
+      { "nom": "Facebook & TikTok", "role": "Promotional content, ad copy and support in running the campaigns." },
+      { "nom": "WhatsApp Business", "role": "Customer conversations, product presentation, prospecting and follow-up." }
+    ]
+  },
+  "festisol": {
+    "nom": "FestiSol",
+    "sousTitre": "Non-profit communication and coordination, Borgou-Donga",
+    "infos": ["CELEF-Benin Alumni Network", "2025 and 2026 editions", "Secretary General"],
+    "texte": "FestiSol promotes solidarity, civic engagement and sustainable development. The CELEF-Benin Alumni Network has been its lead organisation in northern Benin since 2025.",
+    "suite": "I wrote social media posts, institutional content and speeches. The texts were approved with the network’s Vice-President.",
+    "activitesTitre": "Activities showcased",
+    "activites": ["Official launch in Parakou", "Awareness and tree planting in Bassila", "Reusable bag workshops", "Local products fair"]
+  }
+}

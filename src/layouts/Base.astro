@@ -3,11 +3,16 @@ import '@fontsource-variable/bricolage-grotesque/opsz.css';
 import '@fontsource-variable/instrument-sans';
 import '../styles/global.css';
 
-interface Props { titre: string; description: string; lang?: string; donnees?: object }
-const { titre, description, lang = 'fr', donnees } = Astro.props;
-const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+import { base, contenu, type Langue } from '../scripts/i18n';
+
+// `autre` : adresse de la même page dans l'autre langue
+interface Props { titre: string; description: string; lang: Langue; autre: string; donnees?: object }
+const { titre, description, lang, autre, donnees } = Astro.props;
+const { ui } = contenu(lang);
 const url = new URL(Astro.url.pathname, Astro.site);
-const apercu = new URL(`${base}og-image.jpg`, Astro.site);
+const urlAutre = new URL(autre, Astro.site);
+const [urlFr, urlEn] = lang === 'fr' ? [url, urlAutre] : [urlAutre, url];
+const apercu = new URL(`${base}${ui.apercu}`, Astro.site);
 ---
 <!doctype html>
 <html lang={lang}>
@@ -17,10 +22,13 @@ const apercu = new URL(`${base}og-image.jpg`, Astro.site);
     <title>{titre}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={url} />
+    <link rel="alternate" hreflang="fr" href={urlFr} />
+    <link rel="alternate" hreflang="en" href={urlEn} />
+    <link rel="alternate" hreflang="x-default" href={urlFr} />
     <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
     <meta name="theme-color" content="#4a1b6b" />
     <meta property="og:type" content="website" />
-    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:locale" content={ui.locale} />
     <meta property="og:title" content={titre} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={url} />
@@ -31,7 +39,7 @@ const apercu = new URL(`${base}og-image.jpg`, Astro.site);
     {donnees && <script is:inline type="application/ld+json" set:html={JSON.stringify(donnees).replace(/</g, '\\u003c')} />}
   </head>
   <body>
-    <a class="evitement" href="#contenu">Aller au contenu</a>
+    <a class="evitement" href="#contenu">{ui.evitement}</a>
     <slot />
     <script>import '../scripts/fantome.js';</script>
   </body>

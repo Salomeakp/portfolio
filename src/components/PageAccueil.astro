@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import EnTete from './EnTete.astro';
+import Hero from './Hero.astro';
+import APropos from './APropos.astro';
+import Services from './Services.astro';
+import Projets from './Projets.astro';
+import AvantApres from './AvantApres.astro';
+import Parcours from './Parcours.astro';
+import Contact from './Contact.astro';
+import Pied from './Pied.astro';
+import { accueil, contenu, type Langue } from '../scripts/i18n';
+
+const { lang } = Astro.props as { lang: Langue };
+const { profil } = contenu(lang);
+const autre = accueil(lang === 'fr' ? 'en' : 'fr');
+
+const donnees = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: `${profil.prenom} ${profil.nom}`,
+  alternateName: profil.nomComplet,
+  jobTitle: profil.titre,
+  url: new URL(accueil(lang), Astro.site).href,
+  sameAs: [profil.contact.linkedin],
+};
+---
+<Base lang={lang} autre={autre} titre={`${profil.prenom} ${profil.nom}, ${profil.titre}`} description={profil.description} donnees={donnees}>
+  <EnTete lang={lang} autre={autre} />
+  <main id="contenu">
+    <Hero lang={lang} />
+    <APropos lang={lang} />
+    <Services lang={lang} />
+    <Projets lang={lang} />
+    <AvantApres lang={lang} />
+    <Parcours lang={lang} />
+    <Contact lang={lang} />
+  </main>
+  <Pied lang={lang} />
+</Base>

@@ -4,7 +4,7 @@ Site statique fait avec [Astro](https://astro.build), publié sur GitHub Pages.
 
 ## Modifier un texte
 
-Tous les textes de contenu sont dans `src/content/fr/`. Il suffit de changer ce qui est entre guillemets.
+Les textes français sont dans `src/content/fr/`, les textes anglais dans `src/content/en/`, avec les mêmes noms de fichiers. Il suffit de changer ce qui est entre guillemets, dans les deux langues.
 
 | Fichier | Contenu |
 |---|---|
@@ -15,6 +15,7 @@ Tous les textes de contenu sont dans `src/content/fr/`. Il suffit de changer ce 
 | `avant-apres.json` | L'annonce réécrite |
 | `parcours.json` | Expériences et formations |
 | `competences.json` | Compétences |
+| `ui.json` | Menu, boutons, titres de sections, descriptions des photos |
 
 Les couleurs sont au début de `src/styles/global.css`, les photos dans `src/assets/photos/`.
 

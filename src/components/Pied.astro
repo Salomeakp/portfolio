@@ -1,11 +1,13 @@
 ---
-import profil from '../content/fr/profil.json';
+import { contenu, type Langue } from '../scripts/i18n';
+const { lang } = Astro.props as { lang: Langue };
+const { profil, ui } = contenu(lang);
 ---
 <footer class="sur-nuit">
   <div class="cadre">
     <p>© {new Date().getFullYear()} {profil.nomComplet}</p>
     <p>{profil.lieu}</p>
-    <p>Photos : SMS PROD</p>
+    <p>{ui.credit}</p>
   </div>
 </footer>
 

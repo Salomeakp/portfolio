@@ -1,0 +1,27 @@
+[
+  {
+    "titre": "Digital communication strategy",
+    "resume": "Knowing who you are talking to, what to say, and when.",
+    "points": ["Communication strategies for organisations and brands", "Defining goals and target audiences", "Editorial calendars", "Post scheduling"]
+  },
+  {
+    "titre": "LinkedIn communication and management",
+    "resume": "A clear profile and regular posts, in your own voice.",
+    "points": ["LinkedIn profile optimisation", "Post writing", "Content strategies", "Editorial calendars", "Account management and engagement"]
+  },
+  {
+    "titre": "Writing and content creation",
+    "resume": "The texts you never have time to write.",
+    "points": ["Social media posts", "Promotional and sales copy", "Speeches and addresses", "Minutes and activity reports", "Professional and institutional presentations"]
+  },
+  {
+    "titre": "Event and non-profit communication",
+    "resume": "Announcing the event, bringing it to life, keeping a written record.",
+    "points": ["Speeches and addresses", "Press releases and event announcements", "Activity and project reports", "Content to promote events", "Coordination of event communication"]
+  },
+  {
+    "titre": "Sales communication and digital marketing",
+    "resume": "Presenting an offer, answering customers, following up at the right time.",
+    "points": ["Sales messages for WhatsApp", "Product and service presentation", "Ad copy for Facebook and TikTok", "Social media ad campaign management", "Prospecting and customer follow-up", "WhatsApp Business account management"]
+  }
+]

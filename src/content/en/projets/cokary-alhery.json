@@ -1,0 +1,27 @@
+{
+  "ordre": 1,
+  "nom": "COKARY ALHERY",
+  "ambiance": "sur-violet",
+  "tailles": ["24cqw", "13.4cqw"],
+  "sousTitre": "Mentoring girls and leading a project on the ground",
+  "description": "COKARY ALHERY, an NGO in Natitingou, Benin: mentoring girls and leading the distribution of school kits to about 30 girl leaders.",
+  "faits": [["Organisation", "COKARY ALHERY, NGO"], ["Period", "2022–2024"], ["Location", "Natitingou, Benin"], ["Role", "Founding member, then project director in 2024"]],
+  "sections": [
+    {
+      "type": "liste",
+      "titre": "Mentoring girls",
+      "intro": "From 2022 to 2024, as a founding member, I supported girls as they gained confidence, took initiative and discovered entrepreneurship.",
+      "points": ["Coaching and mentoring girls", "Developing leadership, initiative and independence", "Introducing income-generating activities: making toffees and snacks", "Encouraging entrepreneurship and helping them value their skills"]
+    },
+    {
+      "type": "chiffre",
+      "titre": "Distributing school kits in 2024",
+      "avant": "About",
+      "chiffre": "30",
+      "legende": "girl leaders supported at CEG 1 Natitingou, a public secondary school",
+      "intro": "I led this project on the ground, under the supervision of the NGO’s Executive Director.",
+      "etapes": [["Prepare", "Contributing to project preparation"], ["Coordinate", "Coordinating each stage on the ground"], ["Monitor", "Following up on activities as they were carried out"], ["Distribute", "Organising the distribution of the school kits"]]
+    }
+  ],
+  "competences": ["Project management", "operational coordination", "non-profit leadership", "mentoring and coaching", "youth support", "introduction to entrepreneurship", "activity planning"]
+}

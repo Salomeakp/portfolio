@@ -1,0 +1,25 @@
+{
+  "locale": "en_GB",
+  "autreLangue": { "code": "fr", "nom": "Français" },
+  "apercu": "og-image-en.jpg",
+  "evitement": "Skip to content",
+  "menu": { "ouvrir": "Menu", "fermer": "Close", "nav": "Main navigation", "navMobile": "Mobile menu" },
+  "ancres": { "apropos": "about", "services": "services", "projets": "projects", "parcours": "background", "contact": "contact" },
+  "liens": { "apropos": "About", "services": "Services", "projets": "Projects", "parcours": "Background", "contact": "Contact" },
+  "boutons": { "whatsapp": "Chat on WhatsApp", "projets": "See my projects", "projetWhatsapp": "Discuss your project on WhatsApp" },
+  "photos": {
+    "accueil": "Salomé AKPO, arms crossed, in a mustard top, looking to the side",
+    "apropos": "Salomé AKPO standing with one hand on the hip, in a pink top and navy trousers",
+    "contact": "Salomé AKPO standing with arms crossed, in a mustard top and black trousers"
+  },
+  "titres": {
+    "avantApres": "The same announcement, rewritten", "avant": "Before", "apres": "After",
+    "formation": "Education", "competences": "Skills", "competencesProjet": "Skills used"
+  },
+  "decouvrir": "Explore the {nom} project",
+  "tousProjets": "All projects",
+  "projetSuivant": "Next project",
+  "titreProjet": "{nom}, a project by {auteur}",
+  "email": "Email",
+  "credit": "Photos: SMS PROD"
+}

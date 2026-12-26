@@ -1,18 +1,20 @@
 ---
+import { contenu, type Langue } from '../scripts/i18n';
 import Fantome from './Fantome.astro';
-import demo from '../content/fr/avant-apres.json';
+const { lang } = Astro.props as { lang: Langue };
+const { avantApres: demo, ui } = contenu(lang);
 ---
 <section class="section sur-creme" id="avant-apres" aria-labelledby="titre-avant-apres">
   <div class="cadre">
-    <h2 class="titre-section" id="titre-avant-apres">La même annonce, réécrite</h2>
+    <h2 class="titre-section" id="titre-avant-apres">{ui.titres.avantApres}</h2>
     <p class="mention doux">{demo.mention}</p>
     <div class="duo">
       <div class="avant">
-        <h3><Fantome texte="Avant" vide /></h3>
+        <h3><Fantome texte={ui.titres.avant} vide /></h3>
         {demo.avant.map((p) => <p>{p}</p>)}
       </div>
       <div class="apres sur-violet">
-        <h3><Fantome texte="Après" /></h3>
+        <h3><Fantome texte={ui.titres.apres} /></h3>
         {demo.apres.map((p) => <p>{p}</p>)}
       </div>
     </div>

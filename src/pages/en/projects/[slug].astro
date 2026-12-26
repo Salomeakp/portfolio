@@ -1,0 +1,6 @@
+---
+import PageProjet from '../../../components/PageProjet.astro';
+import { cheminsProjets } from '../../../scripts/i18n';
+export const getStaticPaths = () => cheminsProjets('en');
+---
+<PageProjet lang="en" {...Astro.props} />

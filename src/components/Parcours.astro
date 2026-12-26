@@ -1,10 +1,11 @@
 ---
-import parcours from '../content/fr/parcours.json';
-import competences from '../content/fr/competences.json';
+import { contenu, type Langue } from '../scripts/i18n';
+const { lang } = Astro.props as { lang: Langue };
+const { parcours, competences, ui } = contenu(lang);
 ---
-<section class="section sur-creme" id="parcours">
+<section class="section sur-creme" id={ui.ancres.parcours}>
   <div class="cadre">
-    <h2 class="titre-section">Parcours</h2>
+    <h2 class="titre-section">{ui.liens.parcours}</h2>
     <ol class="experiences">
       {parcours.experiences.map((e) => (
         <li>
@@ -17,7 +18,7 @@ import competences from '../content/fr/competences.json';
 
     <div class="bas">
       <div>
-        <h2 class="sous-section">Formation</h2>
+        <h2 class="sous-section">{ui.titres.formation}</h2>
         <ol class="formations">
           {parcours.formations.map((f) => (
             <li>
@@ -28,7 +29,7 @@ import competences from '../content/fr/competences.json';
         </ol>
       </div>
       <div>
-        <h2 class="sous-section">Compétences</h2>
+        <h2 class="sous-section">{ui.titres.competences}</h2>
         {competences.map((c) => (
           <div class="groupe">
             <h3>{c.titre}</h3>

@@ -1,0 +1,26 @@
+{
+  "ordre": 2,
+  "nom": "Oré Afrik",
+  "ambiance": "sur-or",
+  "tailles": ["29cqw", "25cqw"],
+  "sousTitre": "Getting hair care products known and turning interest into sales",
+  "description": "Oré Afrik, hair products and natural care: digital communication, Facebook and TikTok advertising, customer relations on WhatsApp Business.",
+  "faits": [["Business", "Oré Afrik"], ["Sector", "Hair products and natural care"], ["Setting", "Hands-on experience"], ["Tools", "Facebook, TikTok, WhatsApp Business"]],
+  "sections": [
+    {
+      "type": "texte",
+      "titre": "The context",
+      "paragraphes": ["Oré Afrik sells hair care products.", "I work on its digital communication and product promotion, with one goal: making the products more visible and helping to bring in new customers."]
+    },
+    {
+      "type": "groupes",
+      "titre": "From advert to conversation",
+      "groupes": [
+        { "titre": "Attract", "lieu": "Facebook and TikTok", "points": ["Managing promotional content", "Writing ad and sales copy", "Helping to run ad campaigns"] },
+        { "titre": "Talk", "lieu": "WhatsApp Business", "points": ["Handling sales conversations with customers", "Presenting products and highlighting offers"] },
+        { "titre": "Convince", "lieu": "Prospecting and follow-up", "points": ["Writing prospecting and follow-up messages", "Contributing ideas on how to convert interest into sales"] }
+      ]
+    }
+  ],
+  "competences": ["Digital communication", "social media management", "advertising copywriting", "digital marketing", "ad campaign management", "customer relations", "conversion strategy"]
+}

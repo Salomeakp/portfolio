@@ -1,13 +1,14 @@
 ---
+import { contenu, lienProjet, remplir, type Langue } from '../scripts/i18n';
 import Fantome from './Fantome.astro';
-import { lienProjet } from '../scripts/liens';
-import projets from '../content/fr/projets.json';
+const { lang } = Astro.props as { lang: Langue };
+const { projets, ui } = contenu(lang);
 const { cokary, oreafrik, festisol } = projets;
 ---
-<section id="projets" aria-labelledby="titre-projets">
+<section id={ui.ancres.projets} aria-labelledby="titre-projets">
   <article class="section sur-violet">
     <div class="cadre">
-      <h2 class="titre-section" id="titre-projets">Projets</h2>
+      <h2 class="titre-section" id="titre-projets">{ui.liens.projets}</h2>
       <div class="cokary">
         <div class="recit">
           <h3>{cokary.nom}</h3>
@@ -15,7 +16,7 @@ const { cokary, oreafrik, festisol } = projets;
           <ul class="infos doux">{cokary.infos.map((i) => <li>{i}</li>)}</ul>
           <p>{cokary.texte}</p>
           <p>{cokary.suite}</p>
-          <a class="lien" href={lienProjet('cokary-alhery')}>Découvrir le projet COKARY ALHERY</a>
+          <a class="lien" href={lienProjet(lang, 'cokary-alhery')}>{remplir(ui.decouvrir, { nom: cokary.nom })}</a>
         </div>
         <p class="resultat">
           <span class="environ">{cokary.chiffreAvant}</span>
@@ -36,7 +37,7 @@ const { cokary, oreafrik, festisol } = projets;
         <div class="recit">
           <ul class="infos">{oreafrik.infos.map((i) => <li>{i}</li>)}</ul>
           <p>{oreafrik.texte}</p>
-          <a class="lien" href={lienProjet('ore-afrik')}>Découvrir le projet Oré Afrik</a>
+          <a class="lien" href={lienProjet(lang, 'ore-afrik')}>{remplir(ui.decouvrir, { nom: oreafrik.nom })}</a>
         </div>
       </div>
       <div class="canaux">
@@ -54,7 +55,7 @@ const { cokary, oreafrik, festisol } = projets;
           <ul class="infos doux">{festisol.infos.map((i) => <li>{i}</li>)}</ul>
         </div>
         <div class="recit"><p>{festisol.texte}</p><p>{festisol.suite}</p>
-          <a class="lien" href={lienProjet('festisol')}>Découvrir le projet FestiSol</a>
+          <a class="lien" href={lienProjet(lang, 'festisol')}>{remplir(ui.decouvrir, { nom: festisol.nom })}</a>
         </div>
         <div>
           <h4 class="petit">{festisol.activitesTitre}</h4>

@@ -1,0 +1,22 @@
+{
+  "mention": "A demonstration written for this site. The announcement and the organisation are fictional.",
+  "avant": [
+    "Hello everyone,",
+    "We are extremely pleased to announce that our organisation is holding a training course on stock management for shopkeepers.",
+    "This highly enriching course will enable participants to build their capacity in this important area.",
+    "Places are limited. Sign up in large numbers!",
+    "Thank you."
+  ],
+  "apres": [
+    "A customer asks for a product. You are sure you have it.",
+    "You search for ten minutes. She leaves.",
+    "That evening, you find it at the back of the storeroom.",
+    "On Saturday morning, we are bringing shopkeepers together to learn how to track stock: know what is left, spot what isn’t selling, reorder before you run out.",
+    "To book your place, comment STOCK."
+  ],
+  "changements": [
+    { "titre": "The opening", "texte": "A scene the reader has already lived through replaces the polite formula." },
+    { "titre": "The content", "texte": "Three things to learn replace “highly enriching”." },
+    { "titre": "The call to action", "texte": "One simple step to take right away." }
+  ]
+}
