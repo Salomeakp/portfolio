@@ -1,14 +1,15 @@
 ---
 // Une section d'étude de cas. Le champ « type » du fichier JSON choisit la mise en page.
 import Fantome from './Fantome.astro';
+import Galerie, { type Photo } from './Galerie.astro';
 interface Groupe { titre: string; lieu: string; points: string[] }
 export interface Section {
   type: string; titre: string; intro?: string; paragraphes?: string[]; points?: string[];
-  groupes?: Groupe[]; note?: string; avant?: string; chiffre?: string; legende?: string; etapes?: string[][];
+  groupes?: Groupe[]; note?: string; avant?: string; chiffre?: string; legende?: string; etapes?: string[][]; photos?: Photo[];
 }
 interface Props { section: Section; ambiance: string }
 const { section: s, ambiance } = Astro.props;
-const fond = s.type === 'chiffre' || s.type === 'geant' ? ambiance : 'sur-creme';
+const fond = ['chiffre', 'geant', 'photos'].includes(s.type) ? ambiance : 'sur-creme';
 ---
 <section class:list={['section', fond, s.type]}>
   <div class="cadre">
@@ -53,6 +54,11 @@ const fond = s.type === 'chiffre' || s.type === 'geant' ? ambiance : 'sur-creme'
       </>
     )}
 
+    {s.type === 'photos' && (s.intro
+      ? <h2 class="edition"><Fantome texte={s.titre} /><span>{s.intro}</span></h2>
+      : <h2>{s.titre}</h2>
+    )}
+
     {s.type === 'geant' && (
       <>
         <h2>{s.titre}</h2>
@@ -60,6 +66,7 @@ const fond = s.type === 'chiffre' || s.type === 'geant' ? ambiance : 'sur-creme'
       </>
     )}
   </div>
+  {s.photos && <div class="bande"><Galerie photos={s.photos} bord /></div>}
 </section>
 
 <style>
@@ -70,6 +77,12 @@ const fond = s.type === 'chiffre' || s.type === 'geant' ? ambiance : 'sur-creme'
   .grand + .grand { margin-top: 1.1rem; }
   .filets { margin-top: 1.75rem; }
   .filets li { padding-block: .85rem; border-top: 1px solid var(--filet); }
+
+  .chiffre + .photos, .photos + .photos { padding-top: 0; }
+  .bande { margin-top: clamp(1.75rem, 3vw, 2.75rem); }
+  .edition { display: flex; flex-wrap: wrap; align-items: baseline; gap: .75rem 1.5rem; }
+  .edition :global(.fantome) { font-size: clamp(5rem, 13vw, 12rem); font-weight: 800; line-height: .85; letter-spacing: -.03em; }
+  .edition span:last-child { font-size: 1.4rem; font-weight: 600; letter-spacing: -.01em; }
 
   .deux { display: grid; gap: 1.75rem; }
   .groupes { display: grid; gap: 3rem; margin-top: clamp(2.25rem, 4vw, 3.5rem); }

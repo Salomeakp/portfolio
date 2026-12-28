@@ -1,41 +1,28 @@
 ---
 import { contenu, lienCv, whatsapp, type Langue } from '../scripts/i18n';
-import { Image } from 'astro:assets';
 import Fantome from './Fantome.astro';
-import photo from '../assets/photos/salome-en-pied.jpg';
 const { lang } = Astro.props as { lang: Langue };
 const { profil, ui } = contenu(lang);
 const { contact } = profil;
 ---
-<section class="sur-violet" id={ui.ancres.contact}>
-  <div class="cadre grille">
-    <div class="texte">
-      <h2><Fantome texte={profil.contactPhrase} /></h2>
-      <ul>
-        <li><a href={whatsapp(lang)}><span>WhatsApp</span>{contact.telephoneAffiche}</a></li>
-        <li><a href={`mailto:${contact.email}`}><span>{ui.email}</span>{contact.email}</a></li>
-        <li><a href={contact.linkedin}><span>LinkedIn</span>Rêmi Salomé AKPO</a></li>
-        <li><a href={lienCv(lang)} download><span>CV</span>{ui.boutons.cvCourt}</a></li>
-      </ul>
-    </div>
-    <div class="photo">
-      <Image src={photo} alt={ui.photos.contact} widths={[480, 800, 1142]} sizes="(min-width: 62rem) 36vw, 100vw" quality={88} />
-    </div>
+<section class="section sur-violet" id={ui.ancres.contact}>
+  <div class="cadre">
+    <h2><Fantome texte={profil.contactPhrase} /></h2>
+    <ul>
+      <li><a href={whatsapp(lang)}><span>WhatsApp</span>{contact.telephoneAffiche}</a></li>
+      <li><a href={`mailto:${contact.email}`}><span>{ui.email}</span>{contact.email}</a></li>
+      <li><a href={contact.linkedin}><span>LinkedIn</span>Rêmi Salomé AKPO</a></li>
+      <li><a href={lienCv(lang)} download><span>CV</span>{ui.boutons.cvCourt}</a></li>
+    </ul>
   </div>
 </section>
 
 <style>
-  .grille { display: grid; gap: 3rem; padding-top: var(--section); }
-  h2 { font-size: clamp(3rem, 6.6vw, 6.75rem); font-weight: 800; line-height: .95; letter-spacing: -.03em; }
-  ul { margin-top: clamp(2.5rem, 5vw, 4rem); border-bottom: 1px solid var(--filet); }
-  li a { display: grid; gap: .15rem; padding-block: 1.1rem; border-top: 1px solid var(--filet); font: 600 clamp(1.3rem, 2vw, 1.75rem)/1.2 var(--titre); letter-spacing: -.01em; text-decoration: none; transition: color .2s; }
-  li a:hover { color: var(--or); }
+  h2 { font-size: clamp(3.25rem, 10.5vw, 12rem); font-weight: 800; line-height: .92; letter-spacing: -.03em; }
+  ul { display: grid; margin-top: clamp(2.5rem, 6vw, 5.5rem); }
+  li a { display: grid; gap: .35rem; height: 100%; padding-block: 1.1rem; border-top: 1px solid var(--filet); font: 600 1.4rem/1.2 var(--titre); letter-spacing: -.01em; text-decoration: none; transition: color .2s, border-color .2s; }
+  li a:hover { color: var(--or); border-color: var(--or); }
   li span { font: 400 1rem/1.4 var(--texte); letter-spacing: 0; color: var(--doux); }
-  .photo { margin-inline: calc(var(--marge) * -1); }
-  @media (min-width: 40rem) { li a { grid-template-columns: 8rem 1fr; align-items: baseline; } }
-  @media (min-width: 62rem) {
-    .grille { grid-template-columns: 7fr 5fr; gap: clamp(3rem, 6vw, 6rem); align-items: end; }
-    .texte { padding-bottom: var(--section); }
-    .photo { margin-inline: 0; }
-  }
+  @media (min-width: 40rem) { ul { grid-template-columns: 1fr 1fr; column-gap: 2rem; } }
+  @media (min-width: 75rem) { ul { grid-template-columns: repeat(4, auto); } }
 </style>

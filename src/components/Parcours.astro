@@ -1,5 +1,6 @@
 ---
 import { contenu, lienCv, type Langue } from '../scripts/i18n';
+import Galerie from './Galerie.astro';
 const { lang } = Astro.props as { lang: Langue };
 const { parcours, competences, ui } = contenu(lang);
 ---
@@ -41,6 +42,11 @@ const { parcours, competences, ui } = contenu(lang);
         ))}
       </div>
     </div>
+
+    <div class="documents">
+      <h2 class="sous-section">{ui.titres.documents}</h2>
+      <Galerie photos={parcours.documents} agrandir={ui.agrandir} />
+    </div>
   </div>
 </section>
 
@@ -52,6 +58,7 @@ const { parcours, competences, ui } = contenu(lang);
   .experiences > li { display: grid; gap: .75rem; padding-block: 1.75rem; border-top: 1px solid var(--filet); }
   .experiences h3 { font-size: clamp(1.6rem, 2.6vw, 2.25rem); line-height: 1.05; margin-bottom: .5rem; }
   .bas { display: grid; gap: 4rem; margin-top: clamp(3.5rem, 7vw, 6rem); }
+  .documents { margin-top: clamp(3.5rem, 7vw, 6rem); }
   .sous-section { font-size: clamp(2rem, 3.6vw, 3rem); margin-bottom: 1.5rem; }
   .bas h3 { font-size: 1.25rem; line-height: 1.2; letter-spacing: -.01em; }
   .formations li, .groupe { padding-block: 1.1rem; border-top: 1px solid var(--filet); }

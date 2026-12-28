@@ -13,6 +13,26 @@
       "paragraphes": ["FestiSol is an initiative that promotes solidarity, civic engagement and action for sustainable development.", "The CELEF-Benin Alumni Network has been its lead organisation in northern Benin since 2025. The 2026 edition is the second held in the region under its leadership."]
     },
     {
+      "type": "photos",
+      "titre": "2025",
+      "intro": "14 to 30 November 2025",
+      "photos": [
+        {"fichier": "festisol-2025-equipe", "alt": "About fifteen people outdoors around the Festival des Solidarités banner, Borgou, 14 to 30 November 2025", "legende": "Around the banner of the 2025 edition"},
+        {"fichier": "festisol-2025-attestations", "alt": "Smiling group on steps, arms raised, holding certificates and the 2025 Festival des Solidarités banner", "legende": "Presentation of certificates"},
+        {"fichier": "festisol-2025-stand", "alt": "A person shows a product to three visitors at a street stall", "legende": "Conversations at a stall"}
+      ]
+    },
+    {
+      "type": "photos",
+      "titre": "2026",
+      "intro": "13 November to 13 December 2026",
+      "photos": [
+        {"fichier": "festisol-2026-lancement", "alt": "About fifteen people behind the banner for the official launch of FestiSol 2026 in Parakou", "legende": "Official launch in Parakou, 27 November 2026"},
+        {"fichier": "festisol-2026-atelier", "alt": "Participants of all ages working around a wooden table in a courtyard", "legende": "Bag-making workshop, 28 November 2026"},
+        {"fichier": "festisol-2026-sacs", "alt": "Group standing under a tree behind a table displaying five colourful bags", "legende": "Presenting the bags, 2026 edition"}
+      ]
+    },
+    {
       "type": "groupes",
       "titre": "My two roles",
       "groupes": [

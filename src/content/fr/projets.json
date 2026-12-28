@@ -3,6 +3,9 @@
     "nom": "COKARY ALHERY",
     "sousTitre": "Accompagnement de jeunes filles et direction de projet",
     "infos": ["ONG COKARY ALHERY", "Natitingou, 2022–2024", "Membre fondatrice"],
+    "photos": [
+      {"fichier": "kits-beneficiaires", "alt": "Une trentaine de personnes réunies dans une salle de classe, dont des filles tenant des kits scolaires, devant la banderole « Don de kits de fournitures scolaires, 2e édition »", "legende": "Remise des kits scolaires au CEG 1 Natitingou"}
+    ],
     "chiffreAvant": "Environ",
     "chiffre": "30",
     "chiffreLegende": "filles leaders bénéficiaires de la distribution de kits scolaires au CEG 1 Natitingou en 2024.",
@@ -25,6 +28,11 @@
     "infos": ["Réseau Alumni CELEF-Bénin", "Éditions 2025 et 2026", "Secrétaire générale"],
     "texte": "FestiSol promeut la solidarité, l’engagement citoyen et le développement durable. Le Réseau Alumni CELEF-Bénin en est l’organisation référente dans le Nord du Bénin depuis 2025.",
     "suite": "J’ai rédigé des publications, des contenus institutionnels et des discours. Les textes ont été validés avec la Vice-présidente du réseau.",
+    "photos": [
+      {"fichier": "festisol-2025-equipe", "alt": "Une quinzaine de personnes en plein air autour de la bannière du Festival des Solidarités, Borgou, 14 au 30 novembre 2025", "legende": "Autour de la bannière de l’édition 2025"},
+      {"fichier": "festisol-2026-lancement", "alt": "Une quinzaine de personnes derrière la bannière du lancement officiel du FestiSol 2026 à Parakou", "legende": "Lancement officiel à Parakou, 27 novembre 2026"},
+      {"fichier": "festisol-2026-sacs", "alt": "Groupe debout sous un arbre devant une table où sont posés cinq sacs colorés", "legende": "Présentation des sacs, édition 2026"}
+    ],
     "activitesTitre": "Activités mises en valeur",
     "activites": [
       "Lancement officiel à Parakou",

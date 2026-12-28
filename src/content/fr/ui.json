@@ -9,17 +9,17 @@
   "boutons": { "whatsapp": "Discuter sur WhatsApp", "projets": "Voir mes projets", "projetWhatsapp": "Parler de votre projet sur WhatsApp", "cv": "Télécharger mon CV (PDF)", "cvCourt": "Télécharger en PDF" },
   "photos": {
     "accueil": "Salomé AKPO, bras croisés, en haut moutarde, le regard tourné vers le côté",
-    "apropos": "Salomé AKPO debout, une main sur la hanche, en haut rose et pantalon bleu nuit",
-    "contact": "Salomé AKPO debout, bras croisés, en haut moutarde et pantalon noir"
+    "apropos": "Salomé AKPO debout, une main sur la hanche, en haut rose et pantalon bleu nuit"
   },
   "titres": {
     "avantApres": "La même annonce, réécrite", "avant": "Avant", "apres": "Après",
-    "formation": "Formation", "competences": "Compétences", "competencesProjet": "Compétences mobilisées"
+    "formation": "Formation", "competences": "Compétences", "competencesProjet": "Compétences mobilisées", "documents": "Certificat et attestation"
   },
+  "agrandir": "Agrandir",
   "decouvrir": "Découvrir le projet {nom}",
   "tousProjets": "Tous les projets",
   "projetSuivant": "Projet suivant",
   "titreProjet": "{nom}, projet de {auteur}",
   "email": "E-mail",
-  "credit": "Photos : SMS PROD"
+  "credit": "Portraits : SMS PROD"
 }

@@ -31,5 +31,9 @@
     { "periode": "2021 – 2024", "titre": "Licence professionnelle en Physique-Chimie (BAPES)", "lieu": "" },
     { "periode": "2021", "titre": "Baccalauréat", "lieu": "CEG Danto, Akpro-Missérété" },
     { "periode": "2017", "titre": "Brevet d’études du premier cycle (BEPC)", "lieu": "CEG Danto" }
+  ],
+  "documents": [
+    {"fichier": "certificat-education-civique", "alt": "Certificat de participation de la Konrad-Adenauer-Stiftung au nom de Toto Rêmi Salomé AKPO, programme Éducation civique des jeunes 2026", "legende": "Certificat de participation, Éducation civique des jeunes 2026, Konrad-Adenauer-Stiftung"},
+    {"fichier": "attestation-ens", "alt": "Attestation de reconnaissance du BSFE-ENS au nom d’Akpo Toto Rêmi Salomé, année académique 2022-2023", "legende": "Attestation de reconnaissance, représentation des étudiants, ENS de Natitingou, 2022–2023"}
   ]
 }

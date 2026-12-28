@@ -36,6 +36,14 @@
         ["Suivre", "Suivi de la mise en œuvre des activités"],
         ["Distribuer", "Organisation de la distribution des kits scolaires"]
       ]
+    },
+    {
+      "type": "photos",
+      "titre": "En images",
+      "photos": [
+        {"fichier": "kits-beneficiaires", "alt": "Une trentaine de personnes réunies dans une salle de classe, dont des filles tenant des kits scolaires, devant la banderole « Don de kits de fournitures scolaires, 2e édition »", "legende": "Remise des kits scolaires au CEG 1 Natitingou"},
+        {"fichier": "kits-groupe", "alt": "Huit personnes debout devant la banderole COKARY ALHERY du projet de soutien à la scolarisation des filles leaders", "legende": "2e édition du don de kits de fournitures scolaires"}
+      ]
     }
   ],
   "competences": ["Gestion de projet", "coordination opérationnelle", "leadership associatif", "encadrement et coaching", "accompagnement des jeunes", "initiation à l’entrepreneuriat", "organisation d’activités"]

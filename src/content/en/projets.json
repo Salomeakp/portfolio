@@ -3,6 +3,9 @@
     "nom": "COKARY ALHERY",
     "sousTitre": "Mentoring girls and leading a project",
     "infos": ["COKARY ALHERY, NGO", "Natitingou, 2022–2024", "Founding member"],
+    "photos": [
+      {"fichier": "kits-beneficiaires", "alt": "About thirty people in a classroom, including girls holding school kits, in front of a banner reading “Don de kits de fournitures scolaires, 2nd edition”", "legende": "Handing out school kits at CEG 1 Natitingou"}
+    ],
     "chiffreAvant": "About",
     "chiffre": "30",
     "chiffreLegende": "girl leaders received school kits at CEG 1 Natitingou, a public secondary school, in 2024.",
@@ -25,6 +28,11 @@
     "infos": ["CELEF-Benin Alumni Network", "2025 and 2026 editions", "Secretary General"],
     "texte": "FestiSol promotes solidarity, civic engagement and sustainable development. The CELEF-Benin Alumni Network has been its lead organisation in northern Benin since 2025.",
     "suite": "I wrote social media posts, institutional content and speeches. The texts were approved with the network’s Vice-President.",
+    "photos": [
+      {"fichier": "festisol-2025-equipe", "alt": "About fifteen people outdoors around the Festival des Solidarités banner, Borgou, 14 to 30 November 2025", "legende": "Around the banner of the 2025 edition"},
+      {"fichier": "festisol-2026-lancement", "alt": "About fifteen people behind the banner for the official launch of FestiSol 2026 in Parakou", "legende": "Official launch in Parakou, 27 November 2026"},
+      {"fichier": "festisol-2026-sacs", "alt": "Group standing under a tree behind a table displaying five colourful bags", "legende": "Presenting the bags, 2026 edition"}
+    ],
     "activitesTitre": "Activities showcased",
     "activites": ["Official launch in Parakou", "Awareness and tree planting in Bassila", "Reusable bag workshops", "Local products fair"]
   }

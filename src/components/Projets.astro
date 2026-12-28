@@ -1,6 +1,7 @@
 ---
 import { contenu, lienProjet, remplir, type Langue } from '../scripts/i18n';
 import Fantome from './Fantome.astro';
+import Galerie from './Galerie.astro';
 const { lang } = Astro.props as { lang: Langue };
 const { projets, ui } = contenu(lang);
 const { cokary, oreafrik, festisol } = projets;
@@ -10,14 +11,17 @@ const { cokary, oreafrik, festisol } = projets;
     <div class="cadre">
       <h2 class="titre-section" id="titre-projets">{ui.liens.projets}</h2>
       <div class="cokary">
-        <div class="recit">
+        <div>
           <h3>{cokary.nom}</h3>
           <p class="sous-titre">{cokary.sousTitre}</p>
           <ul class="infos doux">{cokary.infos.map((i) => <li>{i}</li>)}</ul>
+        </div>
+        <div class="recit">
           <p>{cokary.texte}</p>
           <p>{cokary.suite}</p>
           <a class="lien" href={lienProjet(lang, 'cokary-alhery')}>{remplir(ui.decouvrir, { nom: cokary.nom })}</a>
         </div>
+        <div class="preuve"><Galerie photos={cokary.photos} /></div>
         <p class="resultat">
           <span class="environ">{cokary.chiffreAvant}</span>
           <Fantome texte={cokary.chiffre} class="chiffre" />
@@ -49,6 +53,9 @@ const { cokary, oreafrik, festisol } = projets;
   <article class="section sur-nuit">
     <div class="cadre">
       <h3 class="festisol"><Fantome texte={festisol.nom} /></h3>
+    </div>
+    <div class="bande"><Galerie photos={festisol.photos} bord /></div>
+    <div class="cadre">
       <div class="colonnes">
         <div>
           <p class="sous-titre">{festisol.sousTitre}</p>
@@ -77,7 +84,7 @@ const { cokary, oreafrik, festisol } = projets;
   .cokary h3 { color: var(--or); }
   .resultat { max-width: none; }
   .environ { display: block; font: 600 1.4rem/1 var(--titre); }
-  .resultat :global(.chiffre) { font: 800 clamp(13rem, 60vw, 20rem)/.8 var(--titre); letter-spacing: -.03em; margin-block: 1.25rem 1.75rem; width: max-content; }
+  .resultat :global(.chiffre) { font: 800 clamp(13rem, 60vw, 18rem)/.8 var(--titre); letter-spacing: -.03em; margin-block: 1.25rem 1.75rem; width: max-content; }
   .legende { display: block; max-width: 34ch; font-size: 1.2rem; line-height: 1.4; }
 
   .ore { display: grid; gap: 2rem; }
@@ -88,6 +95,9 @@ const { cokary, oreafrik, festisol } = projets;
   .canaux h4 { font-size: clamp(1.75rem, 3.3vw, 3rem); color: var(--violet); }
   .canaux p { margin-top: .9rem; max-width: 40ch; }
 
+  .preuve { margin-inline: calc(var(--marge) * -1); }
+  .preuve :global(figcaption) { padding-inline: var(--marge); }
+  .bande { margin-top: clamp(2.5rem, 5vw, 4.5rem); }
   .festisol { font-size: 22vw; line-height: .85; letter-spacing: -.025em; }
   .colonnes { display: grid; gap: 2.5rem; margin-top: clamp(2.5rem, 5vw, 4.5rem); }
   .colonnes .sous-titre { margin-top: 0; }
@@ -97,11 +107,16 @@ const { cokary, oreafrik, festisol } = projets;
   .activites li:first-child { border-top: 0; }
 
   @media (min-width: 62rem) {
-    .cokary { grid-template-columns: 1fr 1fr; gap: clamp(3rem, 6vw, 6rem); align-items: end; }
-    .resultat :global(.chiffre) { font-size: min(35vw, 34rem); }
+    .cokary { grid-template-columns: 7fr 5fr; gap: clamp(3rem, 5vw, 5rem) clamp(2.5rem, 5vw, 5rem); }
+    .cokary .recit { padding-top: .5rem; }
+    .preuve { margin-right: 0; }
+    .resultat { align-self: center; }
+    .resultat :global(.chiffre) { font-size: min(27vw, 26rem); }
     .ore { grid-template-columns: 7fr 5fr; gap: clamp(3rem, 6vw, 6rem); align-items: end; }
     .canaux { grid-template-columns: 1fr 1fr; gap: clamp(3rem, 6vw, 6rem); }
     .festisol { font-size: min(21vw, 20rem); }
     .colonnes { grid-template-columns: 3fr 5fr 4fr; gap: clamp(2.5rem, 5vw, 5rem); }
   }
+  /* Au-delà de la largeur du contenu, la photo s'aligne sur le texte. */
+  @media (min-width: 92rem) { .preuve { margin-left: 0; } .preuve :global(figcaption) { padding-left: 0; } }
 </style>

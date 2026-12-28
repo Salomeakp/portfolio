@@ -21,6 +21,14 @@
       "legende": "girl leaders supported at CEG 1 Natitingou, a public secondary school",
       "intro": "I led this project on the ground, under the supervision of the NGO’s Executive Director.",
       "etapes": [["Prepare", "Contributing to project preparation"], ["Coordinate", "Coordinating each stage on the ground"], ["Monitor", "Following up on activities as they were carried out"], ["Distribute", "Organising the distribution of the school kits"]]
+    },
+    {
+      "type": "photos",
+      "titre": "In pictures",
+      "photos": [
+        {"fichier": "kits-beneficiaires", "alt": "About thirty people in a classroom, including girls holding school kits, in front of a banner reading “Don de kits de fournitures scolaires, 2nd edition”", "legende": "Handing out school kits at CEG 1 Natitingou"},
+        {"fichier": "kits-groupe", "alt": "Eight people standing in front of the COKARY ALHERY banner for the project supporting the schooling of girl leaders", "legende": "Second edition of the school kit donation"}
+      ]
     }
   ],
   "competences": ["Project management", "operational coordination", "non-profit leadership", "mentoring and coaching", "youth support", "introduction to entrepreneurship", "activity planning"]

@@ -21,6 +21,26 @@
       ]
     },
     {
+      "type": "photos",
+      "titre": "2025",
+      "intro": "Du 14 au 30 novembre 2025",
+      "photos": [
+        {"fichier": "festisol-2025-equipe", "alt": "Une quinzaine de personnes en plein air autour de la bannière du Festival des Solidarités, Borgou, 14 au 30 novembre 2025", "legende": "Autour de la bannière de l’édition 2025"},
+        {"fichier": "festisol-2025-attestations", "alt": "Groupe souriant sur des marches, bras levés, tenant des attestations et la bannière du Festival des Solidarités 2025", "legende": "Remise d’attestations"},
+        {"fichier": "festisol-2025-stand", "alt": "Une personne présente un produit à trois visiteurs devant un stand, dans la rue", "legende": "Échanges autour d’un stand"}
+      ]
+    },
+    {
+      "type": "photos",
+      "titre": "2026",
+      "intro": "Du 13 novembre au 13 décembre 2026",
+      "photos": [
+        {"fichier": "festisol-2026-lancement", "alt": "Une quinzaine de personnes derrière la bannière du lancement officiel du FestiSol 2026 à Parakou", "legende": "Lancement officiel à Parakou, 27 novembre 2026"},
+        {"fichier": "festisol-2026-atelier", "alt": "Participants de tous âges travaillant autour d’une table en bois, dans une cour", "legende": "Atelier de fabrication de sacs, 28 novembre 2026"},
+        {"fichier": "festisol-2026-sacs", "alt": "Groupe debout sous un arbre devant une table où sont posés cinq sacs colorés", "legende": "Présentation des sacs, édition 2026"}
+      ]
+    },
+    {
       "type": "groupes",
       "titre": "Mes deux rôles",
       "groupes": [

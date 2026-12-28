@@ -18,7 +18,7 @@ Les textes français sont dans `src/content/fr/`, les textes anglais dans `src/c
 | `cv.json` | Expériences détaillées du CV |
 | `ui.json` | Menu, boutons, titres de sections, descriptions des photos |
 
-Les couleurs sont au début de `src/styles/global.css`, les photos dans `src/assets/photos/`.
+Les couleurs sont au début de `src/styles/global.css`, les portraits dans `src/assets/photos/`, les photos d'activités dans `src/assets/photos/activites/`. Ne jamais déposer de document privé dans `public/` : tout ce dossier est publié.
 
 ## Mettre à jour le CV
 

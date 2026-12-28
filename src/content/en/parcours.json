@@ -11,5 +11,9 @@
     { "periode": "2021 – 2024", "titre": "Professional bachelor’s degree in Physics and Chemistry (BAPES)", "lieu": "" },
     { "periode": "2021", "titre": "Baccalauréat, secondary school leaving certificate", "lieu": "CEG Danto, Akpro-Missérété" },
     { "periode": "2017", "titre": "BEPC, lower secondary certificate", "lieu": "CEG Danto" }
+  ],
+  "documents": [
+    {"fichier": "certificat-education-civique", "alt": "Certificate of participation from the Konrad-Adenauer-Stiftung in the name of Toto Rêmi Salomé AKPO, Youth Civic Education programme 2026", "legende": "Certificate of participation, Youth Civic Education 2026, Konrad-Adenauer-Stiftung"},
+    {"fichier": "attestation-ens", "alt": "Certificate of recognition from BSFE-ENS in the name of Akpo Toto Rêmi Salomé, academic year 2022-2023", "legende": "Certificate of recognition, student representation, ENS Natitingou, 2022–2023"}
   ]
 }
